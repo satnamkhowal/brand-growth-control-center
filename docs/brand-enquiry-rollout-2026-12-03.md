@@ -17,3 +17,17 @@ Standard: four visible fields (name, email, phone, message), preserve existing o
 | Forsk Technologies | Backend blocker | README describes static downloadable forms, not email delivery. Establish authorized production backend, recipient and hosting before enabling live submission |
 
 Release gates: inspect exact-head diff and overlapping PRs; PHP lint, mobile rendering, accessibility, valid/invalid and spam submission, existing CRM/storage compatibility, admin and user mailbox receipt, coverage checks, independent review and passing CI. No application PR merged or production deployment claimed. Do not bypass canonical merge policy. Next batch: homepage/course/blog coverage, validated page metadata, and brand-specific mail routing. 
+
+## Continuation checkpoint — 2026-12-03
+
+User authorized continuing implementation and merging validated PRs without another permission request. Source diff reviewed; no separate independent reviewer approval obtained. No live mailbox/CRM tests performed. All four original UI PRs merged after their available CI succeeded:
+
+- CadMate India #7: c5869a9e19d82ef0d959ffad74dcc096ef51b591 (PHP, browser and enquiry contract CI passed).
+- Groot Academy #970: 7e1b0c471b4f7a372c84f95bf0868565e439e553 (all three reported workflows passed).
+- Forsk Coding School #287: ae07ea110157274cf8f3d891ae06893921c956d4 (added targeted PHP syntax and four-field source contract CI; passed).
+- Jaipur Engineers #164: 8bd6cafceb33e07a513773ba714fc3f5d26f63cb (same targeted CI; passed).
+- Groot Software: https://github.com/satnamkhowal/grootsoftware.com/pull/41 — canonical HTML/PHP contact forms use POST, validated contact-specific fields and source URL/title. Pending CI and actual mail validation.
+- Clever Ape Academy: https://github.com/satnamkhowal/cleverapeacademy.com/pull/34 — contact/index.php gains four-field form, CSRF, honeypot, session/IP rate limiting and configured brand mail routing. Pending checks, mock-mail test, hosting configuration; no durable storage or user welcome email yet. Do not merge until those release gates are reconciled.
+- Forsk Technologies: still static backend; identify approved sender/hosting before implementation.
+
+Next: verify existing homepage/course/blog templates, brand-specific delivery and CRM persistence; no production deployment inferred from merges. Do not duplicate active PRs or force-push.
