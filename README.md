@@ -1,6 +1,6 @@
 # Brand Growth Control Center
 
-Central coordination hub for eight brands and their authorized workstreams.
+Central coordination hub for nine brands and their authorized workstreams.
 
 ## Operating rules
 
@@ -21,13 +21,14 @@ Central coordination hub for eight brands and their authorized workstreams.
 6. CadMate India
 7. Groot Software
 8. Forsk Technologies
+9. Disha Computer Classes
 
 ## Current control board
 
 | Priority | Brand | Owner | Status | Evidence / next action |
 | --- | --- | --- | --- | --- |
 | P0 | Jaipur Engineers | Account 1 / Master Supervisor | In review | Audit open PRs and branches; reconcile safe changes to current main and validate before merging. |
-| P0 | Canonical brand repository locks | Central Controller | Locked | [Canonical repository lock registry](data/brand-repository-locks.json); all eight brand source repositories recorded. |
+| P0 | Canonical brand repository locks | Central Controller | Locked | [Canonical repository lock registry](data/brand-repository-locks.json); all nine brand source repositories recorded. |
 | P0 | Central coordination | Account 1 / Master Supervisor | Active | Maintain canonical repository mapping, access status, active task and validation evidence. |
 | P0 | Forsk Coding School | Forsk implementation / Central Controller | In review | [2026-10-23 work log + continuation prompt](documents/forsk-coding-school/WORK-LOG-2026-10-23.md): alumni PR #39 merged to code; trainers PR #38 still open; events hub branch and brochure/SEO QA pending. |
 
