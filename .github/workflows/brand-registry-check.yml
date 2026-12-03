@@ -1,0 +1,29 @@
+name: Brand Registry Check
+on:
+  pull_request:
+    paths:
+      - 'data/brand-repository-locks.json'
+      - '.github/workflows/brand-registry-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/brand-repository-locks.json'
+      - '.github/workflows/brand-registry-check.yml'
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d = json.loads(Path('data/brand-repository-locks.json').read_text())
+          rows = d['brands']
+          for key in ('brand','canonical_repository','canonical_website'):
+              assert len({x[key] for x in rows}) == len(rows)
+          assert all(x['status'] == 'locked' and x['canonical_repository'].startswith(d['repository_owner'] + '/') for x in rows)
+          print(f'{len(rows)} unique locked brand repositories')
+          PY
