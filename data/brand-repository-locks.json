@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Authoritative brand-to-repository lock registry. Canonical source repositories must not be changed by cross-brand work unless this registry is explicitly updated.",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-03",
   "repository_owner": "satnamkhowal",
   "brands": [
     {
@@ -53,6 +53,13 @@
       "canonical_repository": "satnamkhowal/forsktechnologies.com",
       "canonical_website": "https://forsktechnologies.com",
       "status": "locked"
+    },
+    {
+      "brand": "Disha Computer Classes",
+      "canonical_repository": "satnamkhowal/dishacomputerclasses.com",
+      "canonical_website": "https://dishacomputerclasses.com",
+      "status": "locked",
+      "notes": "Owner-authorized canonical source; main branch verified through GitHub on 2026-12-03."
     }
   ],
   "merge_policy": {
