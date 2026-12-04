@@ -14,3 +14,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Forsk SQL course selection
 
 [PR 299](https://github.com/satnamkhowal/forsk-coding-school/pull/299) adapts the SQL manuscript into the existing registered student/professional comparison article. Verified archive membership, course landing-page source and committed article and image brief. Pending merge, rendered-page check and separate hero production. Other course entries retain their prior status.
+
+
+### Jaipur Engineers Power BI
+
+[Registered portfolio article and hero brief](https://github.com/satnamkhowal/jaipurengineers.com/pull/169). Source files checked on the PR branch. Normal blog routing uses /blogs/post?slug=power-bi-filter-context-portfolio-jaipur. Merge, live rendering and replacement hero remain pending. Other course entries retain their previous status.
