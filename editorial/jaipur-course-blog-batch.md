@@ -1,0 +1,12 @@
+# Jaipur course comparison blog batch
+
+Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editorial drafts for eight brands. Seven brand repositories and one centrally staged Talta batch. Each index links the manuscripts and image briefs. Public site integration and image production pending. Project exercises are shared across editions; review local offerings before publication.
+
+- [Groot Academy — 77 manuscripts](https://github.com/satnamkhowal/grootacademy.com/blob/09b64557544c312f0e6dfc5692e8acf53043c48f/marketing/jaipur-course-guides/README.md)
+- [Forsk Coding School — 77 manuscripts](https://github.com/satnamkhowal/forsk-coding-school/blob/144c1fe34d4082e18a8bc3c8a32ec89c8dbb924c/marketing/jaipur-course-guides/README.md)
+- [Jaipur Engineers — 77 manuscripts](https://github.com/satnamkhowal/jaipurengineers.com/blob/be98f53ebdd0b983b7b4daf8bb78369719ad7f36/marketing/jaipur-course-guides/README.md)
+- [Mango Engineers — 77 manuscripts](https://github.com/satnamkhowal/mangoengineers.com/blob/0157e37c28d175710f3b4e99dc317d57dded4933/marketing/jaipur-course-guides/README.md)
+- [Clever Ape Academy — 77 manuscripts](https://github.com/satnamkhowal/cleverapeacademy.com/blob/f77d561c967214c9e7d9195e16a7e273c7f79784/marketing/jaipur-course-guides/README.md)
+- [Groot Software — 77 manuscripts](https://github.com/satnamkhowal/grootsoftware.com/blob/25be03c5a2201de0c7df44311ba6906febf51296/marketing/jaipur-course-guides/README.md)
+- [Forsk Technologies — 77 manuscripts](https://github.com/satnamkhowal/forsktechnologies.com/blob/b6ade65e5dd56744312d64cab378cf3d79350960/marketing/jaipur-course-guides/README.md)
+- [Talta Software — 77 manuscripts](https://github.com/satnamkhowal/brand-growth-control-center/blob/dca30d299708f68aeea3aa3e8d85fa394ee82ea4/editorial/talta-software/marketing/jaipur-course-guides/README.md)
