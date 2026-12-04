@@ -10,3 +10,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 - [Groot Software — 77 manuscripts](https://github.com/satnamkhowal/grootsoftware.com/blob/25be03c5a2201de0c7df44311ba6906febf51296/marketing/jaipur-course-guides/README.md)
 - [Forsk Technologies — 77 manuscripts](https://github.com/satnamkhowal/forsktechnologies.com/blob/b6ade65e5dd56744312d64cab378cf3d79350960/marketing/jaipur-course-guides/README.md)
 - [Talta Software — 77 manuscripts](https://github.com/satnamkhowal/brand-growth-control-center/blob/dca30d299708f68aeea3aa3e8d85fa394ee82ea4/editorial/talta-software/marketing/jaipur-course-guides/README.md)
+
+### Forsk SQL course selection
+
+[PR 299](https://github.com/satnamkhowal/forsk-coding-school/pull/299) adapts the SQL manuscript into the existing registered student/professional comparison article. Verified archive membership, course landing-page source and committed article and image brief. Pending merge, rendered-page check and separate hero production. Other course entries retain their prior status.
