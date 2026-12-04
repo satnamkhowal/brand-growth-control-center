@@ -54,3 +54,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Mango Engineers Core Java and Data Analytics
 
 [PR 758](https://github.com/satnamkhowal/mangoengineers.com/pull/758) registers the library loan and returns-report guides with clean routes, course-specific links and two image briefs. All four files verified on the commit. Three Mango topics now have recorded integration PRs, including Python. Remaining 74 need reconciliation or integration. Live rendering, merge and separate hero production unverified.
+
+
+### Groot Academy full stack audience guides
+
+[PR 980](https://github.com/satnamkhowal/grootacademy.com/pull/980) stages requested topics 9 (after MCA) and 10 (B.Tech students) with two indexed routes, course links, sitemap entries and hero prompts. Verified five committed files. Render, merge, live publication and image production pending. Continue with the remaining full stack series and the separate 77-course backlog.
