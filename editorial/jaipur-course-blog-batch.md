@@ -39,3 +39,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Forsk Technologies software testing
 
 [PR 32](https://github.com/satnamkhowal/forsktechnologies.com/pull/32) registers the refund handover guide in blog.html and sitemap.xml. Four committed files verified. Merge, live-page check and separate hero production pending. Other course coverage retains its previous status.
+
+
+### Talta Software full stack
+
+[Expanded seat-booking course guide](talta-software/marketing/jaipur-course-guides/full-stack-development-institute-guide-jaipur.md) and [hero brief](talta-software/marketing/jaipur-course-guides/full-stack-seat-booking-jaipur-hero.md) staged in place. No connected Talta production repository or verifiable course landing page was identified. Public routing, internal course link, blog registration and image production remain pending. The remaining 76 Talta manuscripts retain their prior status.
