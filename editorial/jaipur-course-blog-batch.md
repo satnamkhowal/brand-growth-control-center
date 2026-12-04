@@ -29,3 +29,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Clever Ape Academy SEO
 
 [PR 38](https://github.com/satnamkhowal/cleverapeacademy.com/pull/38) registers the expanded SEO course comparison manuscript, course link, sitemap route and hero brief. Verified four branch files. Merge, live render and separate image workflow pending. Other course entries keep their existing status.
+
+
+### Groot Software UI/UX
+
+[PR 44](https://github.com/satnamkhowal/grootsoftware.com/pull/44) integrates the UI/UX internship preparation manuscript at /blog/ui-ux-internship-jaipur-booking-prototype/ with blog.html, sitemap and hero brief. All four files read back. Merge, live page check and image production pending. Other drafts retain their prior status.
