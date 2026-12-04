@@ -24,3 +24,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Mango Engineers Python
 
 [PR 748](https://github.com/satnamkhowal/mangoengineers.com/pull/748) expands the Python comparison draft with a six-row CSV lab. Journal catalogue entry, clean article URL and replacement hero brief verified on branch. Review, live check and replacement image pending. Other course drafts retain their prior status.
+
+
+### Clever Ape Academy SEO
+
+[PR 38](https://github.com/satnamkhowal/cleverapeacademy.com/pull/38) registers the expanded SEO course comparison manuscript, course link, sitemap route and hero brief. Verified four branch files. Merge, live render and separate image workflow pending. Other course entries keep their existing status.
