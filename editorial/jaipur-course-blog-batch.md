@@ -49,3 +49,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Clever Ape Academy email and content marketing
 
 [PR 39](https://github.com/satnamkhowal/cleverapeacademy.com/pull/39) stages both course guides in the native registry and sitemap. Five committed files checked. Both landing pages appear in the course sitemap. With the earlier SEO guide, three of the 77 Clever Ape topics have recorded integration PRs. Remaining 74 require reconciliation or integration. Merge status, rendered pages and replacement images unverified.
+
+
+### Mango Engineers Core Java and Data Analytics
+
+[PR 758](https://github.com/satnamkhowal/mangoengineers.com/pull/758) registers the library loan and returns-report guides with clean routes, course-specific links and two image briefs. All four files verified on the commit. Three Mango topics now have recorded integration PRs, including Python. Remaining 74 need reconciliation or integration. Live rendering, merge and separate hero production unverified.
