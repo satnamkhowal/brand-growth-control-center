@@ -59,3 +59,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Academy full stack audience guides
 
 [PR 980](https://github.com/satnamkhowal/grootacademy.com/pull/980) stages requested topics 9 (after MCA) and 10 (B.Tech students) with two indexed routes, course links, sitemap entries and hero prompts. Verified five committed files. Render, merge, live publication and image production pending. Continue with the remaining full stack series and the separate 77-course backlog.
+
+
+### Groot Academy full stack topics 11–13
+
+[PR 981](https://github.com/satnamkhowal/grootacademy.com/pull/981) stages non-IT, beginner and working-professional articles with registry entries, sitemap routes and three image briefs. Six files verified at commit. Merge, rendered route checks and separate images pending. Remaining full stack topics and cross-brand course coverage remain in scope.
