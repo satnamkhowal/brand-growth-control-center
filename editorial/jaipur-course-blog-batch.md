@@ -69,3 +69,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Academy full stack salary topics 14–15
 
 [PR 982](https://github.com/satnamkhowal/grootacademy.com/pull/982) adds India offer comparison and Jaipur vacancy benchmarking guides. Both pages, the shared registry, blog sitemap and two Markdown hero prompts were read back at commit 93ccd170. Merge, live rendering and separate images are pending. Other full stack topics and cross-brand course entries retain their previous status.
+
+### Groot Academy Excel and Advanced Excel
+
+[PR 984](https://github.com/satnamkhowal/grootacademy.com/pull/984) expands the existing indexed Excel career guide with a four-invoice reconciliation lab, course and contact links and a replacement hero brief. Registry and sitemap already contain this route. Both changed files verified against the commit. Merge, live render and image replacement pending. Remaining brand/course entries retain their recorded status.
