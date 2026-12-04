@@ -19,3 +19,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Jaipur Engineers Power BI
 
 [Registered portfolio article and hero brief](https://github.com/satnamkhowal/jaipurengineers.com/pull/169). Source files checked on the PR branch. Normal blog routing uses /blogs/post?slug=power-bi-filter-context-portfolio-jaipur. Merge, live rendering and replacement hero remain pending. Other course entries retain their previous status.
+
+
+### Mango Engineers Python
+
+[PR 748](https://github.com/satnamkhowal/mangoengineers.com/pull/748) expands the Python comparison draft with a six-row CSV lab. Journal catalogue entry, clean article URL and replacement hero brief verified on branch. Review, live check and replacement image pending. Other course drafts retain their prior status.
