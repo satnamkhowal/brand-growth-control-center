@@ -34,3 +34,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Software UI/UX
 
 [PR 44](https://github.com/satnamkhowal/grootsoftware.com/pull/44) integrates the UI/UX internship preparation manuscript at /blog/ui-ux-internship-jaipur-booking-prototype/ with blog.html, sitemap and hero brief. All four files read back. Merge, live page check and image production pending. Other drafts retain their prior status.
+
+
+### Forsk Technologies software testing
+
+[PR 32](https://github.com/satnamkhowal/forsktechnologies.com/pull/32) registers the refund handover guide in blog.html and sitemap.xml. Four committed files verified. Merge, live-page check and separate hero production pending. Other course coverage retains its previous status.
