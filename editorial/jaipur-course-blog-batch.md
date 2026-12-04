@@ -44,3 +44,8 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Talta Software full stack
 
 [Expanded seat-booking course guide](talta-software/marketing/jaipur-course-guides/full-stack-development-institute-guide-jaipur.md) and [hero brief](talta-software/marketing/jaipur-course-guides/full-stack-seat-booking-jaipur-hero.md) staged in place. No connected Talta production repository or verifiable course landing page was identified. Public routing, internal course link, blog registration and image production remain pending. The remaining 76 Talta manuscripts retain their prior status.
+
+
+### Clever Ape Academy email and content marketing
+
+[PR 39](https://github.com/satnamkhowal/cleverapeacademy.com/pull/39) stages both course guides in the native registry and sitemap. Five committed files checked. Both landing pages appear in the course sitemap. With the earlier SEO guide, three of the 77 Clever Ape topics have recorded integration PRs. Remaining 74 require reconciliation or integration. Merge status, rendered pages and replacement images unverified.
