@@ -109,3 +109,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Forsk Coding School Python Programming and JavaScript Development
 
 [PR 302](https://github.com/satnamkhowal/forsk-coding-school/pull/302) rewrites the existing Python practical-project and JavaScript beginner articles with a temperature-log parser and interactive fare calculator. Their registered URLs are preserved, JSON archive entries updated, course links checked and separate hero briefs included. Five files matched on commit readback. Four of 77 Forsk topics now have recorded integration PRs. Remaining 73 require reconciliation or integration. Merge, live rendering and hero replacement pending.
+
+### Clever Ape Academy Figma and Graphic Design
+
+[PR 42](https://github.com/satnamkhowal/cleverapeacademy.com/pull/42) adds a bilingual product card component guide and a print proof course comparison to the native blog registry and sitemap. Both course destinations appear in the repository sitemap. Five files matched the commit. Public course pages could not be fetched; live link checks, merge and hero production remain pending. Seven of 77 Clever Ape topics have recorded integration PRs. Remaining 70 require reconciliation or integration.
