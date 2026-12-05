@@ -121,3 +121,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Jaipur Engineers React Frontend and Node.js Backend
 
 [PR 171](https://github.com/satnamkhowal/jaipurengineers.com/pull/171) adds two original registered guides, one on stable shortlist selections and one on asynchronous report jobs. Course links checked against the official Jaipur pages. Four committed files matched on readback. Native /blogs/post?slug= routing retained. Five of 77 Jaipur Engineers topics have recorded integration PRs; 72 remain to reconcile or integrate. Merge, live render and image production pending.
+
+### Groot Software Data Science Python and Machine Learning Python
+
+[PR 46](https://github.com/satnamkhowal/grootsoftware.com/pull/46) adds survey sampling and forecast evaluation articles to the normal blog index and sitemap with two hero briefs. Official Jaipur internship pathway verified. All five changed files matched the commit. Five of 77 Groot Software topics have recorded integration PRs. Remaining 72 need reconciliation or integration, including the separate combined Data Science Machine Learning topic. Merge, live render and hero images pending.
