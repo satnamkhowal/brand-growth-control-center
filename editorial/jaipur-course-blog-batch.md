@@ -105,3 +105,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Talta Software SQL and Figma
 
 Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur-course-guides/sql-institute-guide-jaipur.md) and [Figma date selector guide](talta-software/marketing/jaipur-course-guides/figma-institute-guide-jaipur.md) in place. Each has a matching adjacent Markdown hero brief and remains listed in the manuscript index. Three of 77 Talta manuscripts now have expanded project guides, leaving 74 to expand or reconcile. No connected Talta production repository surfaced in the owner search, and the brand homepage could not be verified. All public routes, local course links and production index registration remain pending for these drafts.
+
+### Forsk Coding School Python Programming and JavaScript Development
+
+[PR 302](https://github.com/satnamkhowal/forsk-coding-school/pull/302) rewrites the existing Python practical-project and JavaScript beginner articles with a temperature-log parser and interactive fare calculator. Their registered URLs are preserved, JSON archive entries updated, course links checked and separate hero briefs included. Five files matched on commit readback. Four of 77 Forsk topics now have recorded integration PRs. Remaining 73 require reconciliation or integration. Merge, live rendering and hero replacement pending.
