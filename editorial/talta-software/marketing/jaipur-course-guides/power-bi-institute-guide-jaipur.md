@@ -1,23 +1,25 @@
 ---
-title: "How to Evaluate a Power BI Project Course in Jaipur"
-description: "Make a Power BI measure respond to filters. Use this practical to compare Power BI training in Jaipur and assess the feedback you receive during a demo."
+title: "Evaluating a Power BI Course in Jaipur With a Delivery Report"
+description: "Build a small Power BI delivery report to compare Jaipur training. Calculate a weighted on-time rate and check totals, cancellations and empty selections."
 slug: power-bi-institute-guide-jaipur
 ---
 
-# How to Evaluate a Power BI Project Course in Jaipur
+# Evaluating a Power BI Course in Jaipur With a Delivery Report
 
-A report total can recalculate a measure in a different context from individual rows. When comparing Power BI courses in Jaipur, use one small piece of work to see how a trainer explains that distinction.
+A fictional Jaipur delivery desk wants one number for its weekly review. Route A completed two deliveries and both arrived on time. Route B completed eight and four arrived on time. A dashboard shows 75 percent. Before choosing a Power BI course, ask a trainer to let you investigate that number in a demo file.
 
-## Make a Power BI measure respond to filters
+## Decide what one row represents
 
-Choose one region and one month, then manually total the visible orders. Compare the result with a card and matrix, and explain any difference in filter context.
+Create ten rows, each representing one completed delivery. Give each a delivery ID, route, promised date and actual date. Mark a delivery on time when its actual date is on or before its promised date. Add an eleventh row for a cancelled order with no actual date. Agree that cancellations are outside the completed-delivery denominator. Keeping that definition beside the report helps the next person reproduce it.
 
-## Define the review before starting
+## Check a matrix by hand
 
-Agree on one outcome a project reviewer can observe. Write down the starting example and one variation that could change the result. Use the practical below to find out whether your criteria are precise enough.
+Put route on the rows. Count completed deliveries and on-time completed deliveries as separate measures. Divide the second measure by the first with DAX DIVIDE. Route A should show 2/2 and route B 4/8. The total should show 6/10, or 60 percent. Averaging the two displayed percentages gives 75 percent because it gives a two-delivery route the same weight as an eight-delivery route.
 
-## Review a change request
+Select route B in a slicer. The total should now read 50 percent. Select only cancelled orders and inspect the denominator. If it is zero, show a blank rate and a clear count of zero completed deliveries. A displayed zero percent would suggest a set of completed deliveries that all arrived late.
 
-After the first review, ask a partner to change a single requirement. Identify which assumptions, deliverables and checks need revision. Use this discussion to compare how prospective Jaipur courses teach project changes and assess individual contributions.
+## Put one change through the report
 
-[Talta Software](https://taltasoftware.com/)
+Move one late delivery on route B to its promised date. After refreshing, the B rate should become 5/8 and the combined rate 7/10. Ask a classmate to repeat the change using only your metric definition. In a Jaipur course discussion, request feedback on the model relationships if either result stays fixed under a slicer. A screenshot can show the final numbers, while a small test file lets a reviewer explain how each number changed.
+
+[More Talta course comparison guides](README.md)
