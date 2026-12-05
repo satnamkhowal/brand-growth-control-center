@@ -85,3 +85,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Mango Engineers SQL and Power BI
 
 [PR 769](https://github.com/satnamkhowal/mangoengineers.com/pull/769) registers the SQL stock-movement and Power BI closing-stock articles in the Journal catalogue. Six committed files matched on readback. Merge, live route checks and replacement hero images pending. Five of 77 Mango subjects have recorded integration PRs. The other 72 need reconciliation or integration.
+
+### Clever Ape Academy Google Ads and Social Media Marketing
+
+[PR 40](https://github.com/satnamkhowal/cleverapeacademy.com/pull/40) registers two worked course comparison articles, clean routes in the blog registry and sitemap, links to the course URLs listed in the site sitemap and two image briefs. Five files matched the commit. Merge, live page checks and hero production pending. Five of 77 Clever Ape topics have recorded integration PRs. Remaining 72 require reconciliation or integration.
