@@ -158,3 +158,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Mango Engineers Excel and Advanced Excel
 
 [Attendance audit article](https://github.com/satnamkhowal/mangoengineers.com/pull/785) registers the roster reconciliation exercise with the Journal and a clean /blog/advanced-excel-attendance-audit-jaipur/ route. Verified official Jaipur course and contact pages, and matched the three committed files including the replacement hero prompt. Six of 77 Mango topics have integration PRs, 71 remaining. Merge, live rendering and image production pending.
+
+### Mango Engineers UI/UX Design and Figma
+
+[Repair pickup and ticket component guides](https://github.com/satnamkhowal/mangoengineers.com/pull/787) register two Journal articles and clean routes. Confirmed the Jaipur UI/UX outline includes Figma, Tonk Phatak details and the provisional course image. Verified four committed files including separate hero specifications. Eight of 77 Mango topics have recorded integration PRs; 69 remain. Merge, live render and replacement hero production pending.
