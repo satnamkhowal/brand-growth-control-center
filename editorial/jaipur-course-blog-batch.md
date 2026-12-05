@@ -93,3 +93,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Software Python Programming and Data Analytics Python
 
 [PR 45](https://github.com/satnamkhowal/grootsoftware.com/pull/45) adds the timesheet importer and support backlog articles to blog.html and sitemap.xml, with two hero prompts and links to the official internship pathways. Five files matched the commit. Merge, live route checks and separate images pending. With UI/UX, three of 77 Groot Software topics have recorded integration PRs. Remaining 74 require reconciliation or integration.
+
+### Forsk Technologies Frontend and Backend Development
+
+[PR 33](https://github.com/satnamkhowal/forsktechnologies.com/pull/33) adds two indexed course comparison guides covering appointment rescheduling and waitlist promotion. Both clean routes, sitemap entries and hero prompts matched the commit. Local company context checked against the official website. Merge, live rendering and image production pending. Frontend and Backend now have integration PRs; check the separate open Full Stack comparison draft before expanding that topic. Other subjects retain their previous status.
