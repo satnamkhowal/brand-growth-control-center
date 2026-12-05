@@ -138,3 +138,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Forsk Coding School Angular frontend
 
 [Angular booking form article](https://github.com/satnamkhowal/forsk-coding-school/pull/304) updates the existing indexed route, metadata and hero brief. Course and related beginner guide verified on the official site. Separate brochure PR #102 covers a PDF. Including React and Node PR #303, seven of 77 Forsk topics have integration PRs; 70 remain. Merge, live rendering and image production pending.
+
+### Forsk Coding School PHP backend development
+
+[Print quote calculator course guide](https://github.com/satnamkhowal/forsk-coding-school/pull/305) updates the existing registered URL, archive metadata and hero brief. Official PHP course and related guide verified. Worked totals for 99 and 100 cards are ₹842 and ₹750. Eight of 77 Forsk topics have recorded integration PRs; 69 remain. Merge, live render and separate hero production pending.
