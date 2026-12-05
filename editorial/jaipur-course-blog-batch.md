@@ -134,3 +134,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 
 
 Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-course-guides/excel-advanced-excel-institute-guide-jaipur.md) and [Power BI delivery report](talta-software/marketing/jaipur-course-guides/power-bi-institute-guide-jaipur.md). Both include separate adjacent hero briefs. Five of 77 Talta topics expanded, 72 remaining. Production repository, course destinations, local institute details, live index and image production remain unverified. Paths for images are proposed.
+
+### Forsk Coding School Angular frontend
+
+[Angular booking form article](https://github.com/satnamkhowal/forsk-coding-school/pull/304) updates the existing indexed route, metadata and hero brief. Course and related beginner guide verified on the official site. Separate brochure PR #102 covers a PDF. Including React and Node PR #303, seven of 77 Forsk topics have integration PRs; 70 remain. Merge, live rendering and image production pending.
