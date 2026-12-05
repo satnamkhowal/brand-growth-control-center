@@ -154,3 +154,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Forsk Coding School MERN Stack Development
 
 [Stock transfer guide](https://github.com/satnamkhowal/forsk-coding-school/pull/309) refreshes the existing indexed article with retry and competing-update exercises. Checked the official course and Shyam Nagar branch links, matched the schema headline and archive metadata, and verified all three committed files on readback. Twelve of 77 Forsk subjects have recorded integration PRs, leaving 65. Merge, live render and image production pending.
+
+### Mango Engineers Excel and Advanced Excel
+
+[Attendance audit article](https://github.com/satnamkhowal/mangoengineers.com/pull/785) registers the roster reconciliation exercise with the Journal and a clean /blog/advanced-excel-attendance-audit-jaipur/ route. Verified official Jaipur course and contact pages, and matched the three committed files including the replacement hero prompt. Six of 77 Mango topics have integration PRs, 71 remaining. Merge, live rendering and image production pending.
