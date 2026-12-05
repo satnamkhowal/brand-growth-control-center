@@ -150,3 +150,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Forsk Coding School Data Structures and Algorithms
 
 [Sliding-window queue article](https://github.com/satnamkhowal/forsk-coding-school/pull/308) refreshes the existing indexed course comparison. Reviewed title and archive description, structured headline, three PR paths, and official Jaipur branch, learning hub and Java links. Eleven of 77 Forsk subjects have recorded integration PRs, leaving 66. Merge, live render and image production pending.
+
+### Forsk Coding School MERN Stack Development
+
+[Stock transfer guide](https://github.com/satnamkhowal/forsk-coding-school/pull/309) refreshes the existing indexed article with retry and competing-update exercises. Checked the official course and Shyam Nagar branch links, matched the schema headline and archive metadata, and verified all three committed files on readback. Twelve of 77 Forsk subjects have recorded integration PRs, leaving 65. Merge, live render and image production pending.
