@@ -73,3 +73,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Academy Excel and Advanced Excel
 
 [PR 984](https://github.com/satnamkhowal/grootacademy.com/pull/984) expands the existing indexed Excel career guide with a four-invoice reconciliation lab, course and contact links and a replacement hero brief. Registry and sitemap already contain this route. Both changed files verified against the commit. Merge, live render and image replacement pending. Remaining brand/course entries retain their recorded status.
+
+### Groot Academy SQL and Power BI
+
+[PR 985](https://github.com/satnamkhowal/grootacademy.com/pull/985) expands the existing indexed SQL and Power BI career guides with attendance joins and delivery-rate analysis, respectively. Confirmed both routes in registry and sitemap, official course destinations, and exact readback of two articles and two hero briefs. Merge, live rendering and replacement assets pending. Other course and brand entries retain their previous status.
