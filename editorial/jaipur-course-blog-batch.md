@@ -129,3 +129,8 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Forsk Technologies Docker and Linux Fundamentals
 
 [PR 34](https://github.com/satnamkhowal/forsktechnologies.com/pull/34) adds report persistence and file manifest comparison guides, archive links, sitemap entries and hero briefs. Five files matched the commit. The Linux example returned the expected missing credits.txt and extra notes.txt. Docker runtime and live page checks remain pending, along with merge and image production. The separate full stack comparison remains on its open branch; other subjects retain their prior coverage.
+
+### Talta Software Advanced Excel and Power BI
+
+
+Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-course-guides/excel-advanced-excel-institute-guide-jaipur.md) and [Power BI delivery report](talta-software/marketing/jaipur-course-guides/power-bi-institute-guide-jaipur.md). Both include separate adjacent hero briefs. Five of 77 Talta topics expanded, 72 remaining. Production repository, course destinations, local institute details, live index and image production remain unverified. Paths for images are proposed.
