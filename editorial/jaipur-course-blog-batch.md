@@ -81,3 +81,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Forsk Coding School Core Java
 
 [PR 300](https://github.com/satnamkhowal/forsk-coding-school/pull/300) expands the indexed beginner Core Java guide with a seat reservation exercise, verified Jaipur course link, matching archive and schema metadata, and replacement hero brief. Three files matched the commit. The existing sitemap route is retained. Merge, live rendering and image production pending. SQL and Core Java now have recorded integration PRs; 75 other Forsk subjects require reconciliation or integration.
+
+### Mango Engineers SQL and Power BI
+
+[PR 769](https://github.com/satnamkhowal/mangoengineers.com/pull/769) registers the SQL stock-movement and Power BI closing-stock articles in the Journal catalogue. Six committed files matched on readback. Merge, live route checks and replacement hero images pending. Five of 77 Mango subjects have recorded integration PRs. The other 72 need reconciliation or integration.
