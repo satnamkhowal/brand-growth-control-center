@@ -125,3 +125,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Groot Software Data Science Python and Machine Learning Python
 
 [PR 46](https://github.com/satnamkhowal/grootsoftware.com/pull/46) adds survey sampling and forecast evaluation articles to the normal blog index and sitemap with two hero briefs. Official Jaipur internship pathway verified. All five changed files matched the commit. Five of 77 Groot Software topics have recorded integration PRs. Remaining 72 need reconciliation or integration, including the separate combined Data Science Machine Learning topic. Merge, live render and hero images pending.
+
+### Forsk Technologies Docker and Linux Fundamentals
+
+[PR 34](https://github.com/satnamkhowal/forsktechnologies.com/pull/34) adds report persistence and file manifest comparison guides, archive links, sitemap entries and hero briefs. Five files matched the commit. The Linux example returned the expected missing credits.txt and extra notes.txt. Docker runtime and live page checks remain pending, along with merge and image production. The separate full stack comparison remains on its open branch; other subjects retain their prior coverage.
