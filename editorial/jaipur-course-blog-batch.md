@@ -117,3 +117,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Groot Academy Python Programming and Core Java
 
 [PR 986](https://github.com/satnamkhowal/grootacademy.com/pull/986) expands the existing registered career guides with a parcel manifest and tool checkout demo, course links, metadata and two image prompts. Four committed files verified. Both official Jaipur course outlines confirmed. Existing historical recovery PR references both routes; reconcile overlapping files at merge. Merge, render and replacement images pending. Other subjects retain their recorded status.
+
+### Jaipur Engineers React Frontend and Node.js Backend
+
+[PR 171](https://github.com/satnamkhowal/jaipurengineers.com/pull/171) adds two original registered guides, one on stable shortlist selections and one on asynchronous report jobs. Course links checked against the official Jaipur pages. Four committed files matched on readback. Native /blogs/post?slug= routing retained. Five of 77 Jaipur Engineers topics have recorded integration PRs; 72 remain to reconcile or integrate. Merge, live render and image production pending.
