@@ -97,3 +97,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Forsk Technologies Frontend and Backend Development
 
 [PR 33](https://github.com/satnamkhowal/forsktechnologies.com/pull/33) adds two indexed course comparison guides covering appointment rescheduling and waitlist promotion. Both clean routes, sitemap entries and hero prompts matched the commit. Local company context checked against the official website. Merge, live rendering and image production pending. Frontend and Backend now have integration PRs; check the separate open Full Stack comparison draft before expanding that topic. Other subjects retain their previous status.
+
+### Jaipur Engineers SQL and Excel Advanced Excel
+
+[PR 170](https://github.com/satnamkhowal/jaipurengineers.com/pull/170) registers the dispatch reconciliation and shift roster guides with the native blog index and existing /blogs/post?slug= routing. Each links to its official Jaipur course page. Four files verified at the commit, including hero briefs. Merge, live rendering and replacement images pending. Three of 77 Jaipur Engineers topics have recorded integration PRs including Power BI; 74 still require reconciliation or integration.
