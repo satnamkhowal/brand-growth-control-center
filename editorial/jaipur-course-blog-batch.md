@@ -113,3 +113,7 @@ Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur
 ### Clever Ape Academy Figma and Graphic Design
 
 [PR 42](https://github.com/satnamkhowal/cleverapeacademy.com/pull/42) adds a bilingual product card component guide and a print proof course comparison to the native blog registry and sitemap. Both course destinations appear in the repository sitemap. Five files matched the commit. Public course pages could not be fetched; live link checks, merge and hero production remain pending. Seven of 77 Clever Ape topics have recorded integration PRs. Remaining 70 require reconciliation or integration.
+
+### Groot Academy Python Programming and Core Java
+
+[PR 986](https://github.com/satnamkhowal/grootacademy.com/pull/986) expands the existing registered career guides with a parcel manifest and tool checkout demo, course links, metadata and two image prompts. Four committed files verified. Both official Jaipur course outlines confirmed. Existing historical recovery PR references both routes; reconcile overlapping files at merge. Merge, render and replacement images pending. Other subjects retain their recorded status.
