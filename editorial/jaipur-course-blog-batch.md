@@ -162,3 +162,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Mango Engineers UI/UX Design and Figma
 
 [Repair pickup and ticket component guides](https://github.com/satnamkhowal/mangoengineers.com/pull/787) register two Journal articles and clean routes. Confirmed the Jaipur UI/UX outline includes Figma, Tonk Phatak details and the provisional course image. Verified four committed files including separate hero specifications. Eight of 77 Mango topics have recorded integration PRs; 69 remain. Merge, live render and replacement hero production pending.
+
+### Jaipur Engineers Python Programming
+
+[Parcel weight course comparison](https://github.com/satnamkhowal/jaipurengineers.com/pull/172) registers the article at /blogs/post?slug=python-course-jaipur-parcel-weight-check with metadata and an image brief. Verified official course and programming directory links and all three committed files. Six of 77 Jaipur Engineers subjects have recorded integration PRs, leaving 71. Merge, live rendering and replacement image pending.
