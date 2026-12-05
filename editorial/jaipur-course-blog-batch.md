@@ -77,3 +77,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Groot Academy SQL and Power BI
 
 [PR 985](https://github.com/satnamkhowal/grootacademy.com/pull/985) expands the existing indexed SQL and Power BI career guides with attendance joins and delivery-rate analysis, respectively. Confirmed both routes in registry and sitemap, official course destinations, and exact readback of two articles and two hero briefs. Merge, live rendering and replacement assets pending. Other course and brand entries retain their previous status.
+
+### Forsk Coding School Core Java
+
+[PR 300](https://github.com/satnamkhowal/forsk-coding-school/pull/300) expands the indexed beginner Core Java guide with a seat reservation exercise, verified Jaipur course link, matching archive and schema metadata, and replacement hero brief. Three files matched the commit. The existing sitemap route is retained. Merge, live rendering and image production pending. SQL and Core Java now have recorded integration PRs; 75 other Forsk subjects require reconciliation or integration.
