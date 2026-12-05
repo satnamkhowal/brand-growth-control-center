@@ -101,3 +101,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Jaipur Engineers SQL and Excel Advanced Excel
 
 [PR 170](https://github.com/satnamkhowal/jaipurengineers.com/pull/170) registers the dispatch reconciliation and shift roster guides with the native blog index and existing /blogs/post?slug= routing. Each links to its official Jaipur course page. Four files verified at the commit, including hero briefs. Merge, live rendering and replacement images pending. Three of 77 Jaipur Engineers topics have recorded integration PRs including Power BI; 74 still require reconciliation or integration.
+
+### Talta Software SQL and Figma
+
+Expanded the existing [SQL reconciliation guide](talta-software/marketing/jaipur-course-guides/sql-institute-guide-jaipur.md) and [Figma date selector guide](talta-software/marketing/jaipur-course-guides/figma-institute-guide-jaipur.md) in place. Each has a matching adjacent Markdown hero brief and remains listed in the manuscript index. Three of 77 Talta manuscripts now have expanded project guides, leaving 74 to expand or reconcile. No connected Talta production repository surfaced in the owner search, and the brand homepage could not be verified. All public routes, local course links and production index registration remain pending for these drafts.

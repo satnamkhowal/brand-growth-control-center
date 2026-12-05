@@ -1,23 +1,25 @@
 ---
-title: "How to Evaluate a Figma Project Course in Jaipur"
-description: "Test a Figma component across states. Use this practical to compare Figma training in Jaipur and assess the feedback you receive during a demo."
+title: "Choosing a Figma Course in Jaipur With a Date Selector Test"
+description: "Review a date selector across available, selected and unavailable states. Test long labels and trace a design change from the component to the handoff."
 slug: figma-institute-guide-jaipur
 ---
 
-# How to Evaluate a Figma Project Course in Jaipur
+# Choosing a Figma Course in Jaipur With a Date Selector Test
 
-A detached instance can hide a component design flaw. Inspect overrides before fixing the screen. When comparing Figma courses in Jaipur, use one small piece of work to see how a trainer explains that distinction.
+A customer sees a date highlighted in a prototype and assumes a booking is confirmed. The design team meant only that the date was selected. Bring this problem to a Figma course demo and ask to build the smallest interaction that makes the difference visible.
 
-## Test a Figma component across states
+## Build a selector with a separate confirmation step
 
-Build a date selector with default, selected, disabled and error states. Change one shared style and check which instances update without manual repair.
+Start with three dates. Make the first available, the second selected and the third unavailable. Keep the booking action below them. Selecting the first date should clear the previous selection. Confirmation belongs on the next screen after the booking action. Ask a classmate to point to the booked date before they press that action. If they believe a booking already exists, revise the copy or visual hierarchy.
 
-## Define the review before starting
+## Trace a change through the component
 
-Agree on one outcome a project reviewer can observe. Write down the starting example and one variation that could change the result. Use the practical below to find out whether your criteria are precise enough.
+Create a date-cell component with variants for the three states. Use an instance for each date and override its label. Change the shared corner radius and check each variant and each instance. A cell that keeps the old radius gives you a specific design file to inspect: is that variant styled separately, is there an override, or was the instance detached? Record which cause you actually found.
 
-## Review a change request
+Replace a short label with “Wednesday, 30 September” and narrow the frame. Decide whether the component wraps or grows, then check that the booking action remains visible. Add a second cue for the selected state, such as a checkmark and descriptive text, so a reader can distinguish it without relying on colour alone.
 
-After the first review, ask a partner to change a single requirement. Identify which assumptions, deliverables and checks need revision. Use this discussion to compare how prospective Jaipur courses teach project changes and assess individual contributions.
+## Hand over a decision a developer can implement
 
-[Talta Software](https://taltasoftware.com/)
+Give a reviewer the starting frame, the unavailable-date rule and the expected confirmation screen. Ask them to describe what should happen if the selected slot becomes unavailable before confirmation. Capture their answer as a new state and test the revised flow with a fresh participant. When comparing Jaipur courses, ask to see how a mentor comments on the component and whether learners get to submit a second version.
+
+[Browse the Talta Software course guide collection](README.md)
