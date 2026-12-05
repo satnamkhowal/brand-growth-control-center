@@ -89,3 +89,7 @@ Scope: 77 subjects from Groot Academy's course sitemap, adapted as short editori
 ### Clever Ape Academy Google Ads and Social Media Marketing
 
 [PR 40](https://github.com/satnamkhowal/cleverapeacademy.com/pull/40) registers two worked course comparison articles, clean routes in the blog registry and sitemap, links to the course URLs listed in the site sitemap and two image briefs. Five files matched the commit. Merge, live page checks and hero production pending. Five of 77 Clever Ape topics have recorded integration PRs. Remaining 72 require reconciliation or integration.
+
+### Groot Software Python Programming and Data Analytics Python
+
+[PR 45](https://github.com/satnamkhowal/grootsoftware.com/pull/45) adds the timesheet importer and support backlog articles to blog.html and sitemap.xml, with two hero prompts and links to the official internship pathways. Five files matched the commit. Merge, live route checks and separate images pending. With UI/UX, three of 77 Groot Software topics have recorded integration PRs. Remaining 74 require reconciliation or integration.
