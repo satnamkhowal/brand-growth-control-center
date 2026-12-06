@@ -182,3 +182,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Groot Academy Data Science and Machine Learning
 
 [Model evaluation exercise](https://github.com/satnamkhowal/grootacademy.com/pull/991) expands the existing registered /blogs/data-science-machine-learning-career-guide-jaipur/ guide. Verified official course and enquiry pages, registry metadata, and three committed files including the hero prompt. Covers the combined Data Science Machine Learning subject only. Separate Data Science Python and Machine Learning Python entries remain to reconcile. Earlier recorded subjects retain their status. Merge, live rendering and replacement image pending.
+
+### Groot Academy Generative AI
+
+[Source-checking exercise](https://github.com/satnamkhowal/grootacademy.com/pull/992) expands the registered /blogs/generative-ai-tools-career-guide-jaipur/ article. Verified the official Jaipur programme listing and matched all three committed files including the hero brief. Covers Generative AI. AI Productivity Tools and the previously identified Data Science Python and Machine Learning Python topics remain separate. Merge, live rendering and replacement hero pending.
