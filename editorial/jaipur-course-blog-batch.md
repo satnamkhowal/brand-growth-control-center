@@ -190,3 +190,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Jaipur Engineers Core Java and JavaScript Development
 
 [Workshop waitlist and reading timer](https://github.com/satnamkhowal/jaipurengineers.com/pull/173) registers two new course comparisons at /blogs/post?slug=core-java-waitlist-jaipur and /blogs/post?slug=javascript-reading-timer-jaipur. Confirmed the Jaipur course pages and verified four committed files including two hero specifications. Eight of 77 topics now have recorded integration PRs, leaving 69. Merge, live rendering and replacement images pending.
+
+### Mango Engineers JavaScript Development and React Frontend
+
+[Shift planner and colour swatch guides](https://github.com/satnamkhowal/mangoengineers.com/pull/796) registers both planned subjects in the Journal with clean routes. Verified four committed files and the official Jaipur React and full stack pages. JavaScript links to the full stack pathway. Ten of 77 Mango topics have integration PRs, leaving 67. Merge, live render and replacement hero images pending.
