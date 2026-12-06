@@ -178,3 +178,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Clever Ape Academy UI/UX Design
 
 [Delivery address usability guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/43) uses the existing blog registry and sitemap. Verified both course paths in the repository sitemap and the Mansarovar locality against public listings. Four committed files matched on readback. Eight of 77 Clever Ape subjects now have recorded integration PRs; 69 remain. Merge, live rendering and hero production pending.
+
+### Groot Academy Data Science and Machine Learning
+
+[Model evaluation exercise](https://github.com/satnamkhowal/grootacademy.com/pull/991) expands the existing registered /blogs/data-science-machine-learning-career-guide-jaipur/ guide. Verified official course and enquiry pages, registry metadata, and three committed files including the hero prompt. Covers the combined Data Science Machine Learning subject only. Separate Data Science Python and Machine Learning Python entries remain to reconcile. Earlier recorded subjects retain their status. Merge, live rendering and replacement image pending.
