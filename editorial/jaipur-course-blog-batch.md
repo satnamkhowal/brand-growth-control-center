@@ -214,3 +214,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Groot Software Advanced Excel and Power BI
 
 [PR 49](https://github.com/satnamkhowal/grootsoftware.com/pull/49) adds the timesheet audit and ticket resolution guides at /blog/advanced-excel-timesheet-audit-jaipur/ and /blog/power-bi-ticket-resolution-jaipur/. Both registered in blog.html and sitemap.xml. Confirmed all six committed files at 262d93fbee8f7702db7e98360125fea62b716c7e, including two Markdown hero briefs. Verified Mansarovar head office against the official branch page. Eleven of 77 Groot Software subjects have recorded integration work, 66 remain. Merge and live rendering pending.
+
+### Forsk Technologies JavaScript Development and React Frontend Development
+
+[Print quote calculator and latest-result search guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/36) adds both to blog.html and sitemap.xml. Five files verified at 92964fb3973588e1009b4713d6141a26ed3745e7, including the paired Markdown image specifications. Confirmed Madhyam Marg, Mansarovar on the official Jaipur software company page. Nine of 77 subjects now have recorded integration PRs, leaving 68 to reconcile or integrate. Public rendering, merge and image production pending.
