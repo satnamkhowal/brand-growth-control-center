@@ -1,23 +1,23 @@
 ---
-title: "How to Evaluate a Backend Development Project Course in Jaipur"
-description: "Retry a parcel booking. Use this practical to compare Backend Development training in Jaipur and assess the feedback you receive during a demo."
+title: "Choosing a Backend Course in Jaipur with a Parcel Booking Retry"
+description: "Evaluate backend training in Jaipur with a parcel API exercise. Test a lost response, a duplicate booking and two requests arriving together."
 slug: backend-development-institute-guide-jaipur
 ---
 
-# How to Evaluate a Backend Development Project Course in Jaipur
+# Choosing a Backend Course in Jaipur with a Parcel Booking Retry
 
-A timeout describes what the caller observed. The first request may already have succeeded. When comparing Backend Development courses in Jaipur, use one small piece of work to see how a trainer explains that distinction.
+A shop assistant books a parcel, waits for a confirmation and sees the screen time out. Should they press Book again? Use that question in a backend development course demo. Give the fictional parcel Jaipur origin PIN 302001, which India Post lists for Jaipur G.P.O. on MI Road. The example simulates a booking locally and requires no customer information or carrier account. [India Post office listing](https://www.indiapost.gov.in/post-office-details-name?officename=Jaipur+G.P.O.)
 
-## Retry a parcel booking
+## Lose the confirmation after saving the booking
 
-Send the same booking request twice after an apparent timeout. Compare the response with the number of stored parcels and explain how the service recognises a repeated request.
+Start with an empty bookings table. Have the client generate a request identifier when the assistant first presses Book. Save a booking successfully, then deliberately discard the response in the test client. Before retrying, inspect the table. It should already contain one parcel. Send the same payload with the original identifier and check the booking number in the reply. The number should match the saved row and the row count should remain one.
 
-## Define the review before starting
+Change only the parcel weight while keeping the identifier. Agree on a clear conflict response for this case. Returning the previous booking silently would tell the assistant that a heavier parcel had been accepted under the original weight. A genuine second parcel, even one with identical contents, needs a fresh identifier.
 
-Agree on one outcome a project reviewer can observe. Write down the starting example and one variation that could change the result. Use the practical below to find out whether your criteria are precise enough.
+## Make the simultaneous case visible
 
-## Review a change request
+A lookup followed by a separate insert can appear reliable when requests arrive one at a time. In a test, pause two requests after their lookups and then release them together. Both may have seen an empty table. Ask the mentor to demonstrate a database uniqueness constraint scoped to the customer and request identifier, and to handle the losing insert by reading the committed booking. Store the request details needed to detect changed payloads along with that booking.
 
-After the first review, ask a partner to change a single requirement. Identify which assumptions, deliverables and checks need revision. Use this discussion to compare how prospective Jaipur courses teach project changes and assess individual contributions.
+Count confirmation messages as well as rows. A system can create one parcel and still send two confirmations if every retry starts the notification step. Record the confirmed booking number, database count and notification count for each test. In Talta Software’s comparison exercise, the strongest portfolio submission is a short trace that another learner can rerun and explain, including precisely when the first response went missing.
 
-[Talta Software](https://taltasoftware.com/)
+[Read the companion frontend course exercise](frontend-development-institute-guide-jaipur.md).
