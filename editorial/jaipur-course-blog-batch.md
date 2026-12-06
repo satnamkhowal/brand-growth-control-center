@@ -222,3 +222,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Figma and UI/UX Design
 
 [Pickup card handoff and cancellation research guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/37) registers /blog/figma-course-jaipur-pickup-card/ and /blog/ui-ux-course-jaipur-cancellation-research/ in blog.html and sitemap.xml. Verified all five files at 8a3b97a1cb2507fade4cb245a710e8ab68c8d36e, including both Markdown image briefs. Verified the Mansarovar address against the official Jaipur software company page. Eleven of 77 subjects have recorded integration PRs, leaving 66 to reconcile or integrate. Merge and live rendering pending.
+
+### Clever Ape Academy Paid Ads and Web Designing
+
+[Qualified enquiries and responsive workshop guide PR](https://github.com/satnamkhowal/cleverapeacademy.com/pull/44) registers /blogs/paid-ads-course-jaipur-enquiry-quality and /blogs/web-design-course-jaipur-workshop-page in the shared PHP blog registry and sitemap. Both hero prompts include filenames and proposed asset paths. Verified five committed files at f26cbb741085ca66f9cfe9d639b4bbb8872beeb9 and unique entries in the registry and sitemap. PHP CLI unavailable; runtime rendering, merge and image production pending. Ten of 77 subjects have recorded integration PRs, leaving 67.
