@@ -218,3 +218,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies JavaScript Development and React Frontend Development
 
 [Print quote calculator and latest-result search guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/36) adds both to blog.html and sitemap.xml. Five files verified at 92964fb3973588e1009b4713d6141a26ed3745e7, including the paired Markdown image specifications. Confirmed Madhyam Marg, Mansarovar on the official Jaipur software company page. Nine of 77 subjects now have recorded integration PRs, leaving 68 to reconcile or integrate. Public rendering, merge and image production pending.
+
+### Forsk Technologies Figma and UI/UX Design
+
+[Pickup card handoff and cancellation research guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/37) registers /blog/figma-course-jaipur-pickup-card/ and /blog/ui-ux-course-jaipur-cancellation-research/ in blog.html and sitemap.xml. Verified all five files at 8a3b97a1cb2507fade4cb245a710e8ab68c8d36e, including both Markdown image briefs. Verified the Mansarovar address against the official Jaipur software company page. Eleven of 77 subjects have recorded integration PRs, leaving 66 to reconcile or integrate. Merge and live rendering pending.
