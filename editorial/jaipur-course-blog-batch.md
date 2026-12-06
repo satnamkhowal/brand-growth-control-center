@@ -198,3 +198,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Groot Software SQL and Software Testing
 
 [PR 48](https://github.com/satnamkhowal/grootsoftware.com/pull/48) registers `/blog/sql-split-payment-project-jaipur/` and `/blog/software-testing-reschedule-project-jaipur/` in blog.html and sitemap.xml. Verified both articles, both Markdown hero briefs and both discovery files against commit `4673a1c44885524b4b446bd4f51ff702267527ce`. Nine of 77 subjects have recorded integration work, leaving 68. PR open. Live rendering and hero production pending.
+
+### Talta Software Python Programming and JavaScript Development
+
+Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-course-guides/python-programming-institute-guide-jaipur.md) and [JavaScript basket](talta-software/marketing/jaipur-course-guides/javascript-development-institute-guide-jaipur.md) with worked fixtures, metadata and reciprocal links. Adjacent `python-programming-project-hero.md` and `javascript-development-project-hero.md` provide image briefs. Four files verified at their commits. Seven of 77 Talta subjects expanded, 70 remaining. No connected Talta production repository found by owner search. Public registration, course links, local branch details and deployment pending.
