@@ -174,3 +174,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Forsk Technologies DevOps and SQL
 
 [Release rehearsal and unanswered enquiries](https://github.com/satnamkhowal/forsktechnologies.com/pull/35) registers both planned subjects in the archive and sitemap. Verified all five files against the commit and the local software development source. Seven of 77 subjects now have recorded integration PRs across software testing, frontend, backend, Docker, Linux, DevOps and SQL. Seventy remain to reconcile or integrate, including the previously noted separate full stack branch. Merge, live rendering and hero production pending.
+
+### Clever Ape Academy UI/UX Design
+
+[Delivery address usability guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/43) uses the existing blog registry and sitemap. Verified both course paths in the repository sitemap and the Mansarovar locality against public listings. Four committed files matched on readback. Eight of 77 Clever Ape subjects now have recorded integration PRs; 69 remain. Merge, live rendering and hero production pending.
