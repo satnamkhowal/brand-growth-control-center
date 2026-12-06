@@ -166,3 +166,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Jaipur Engineers Python Programming
 
 [Parcel weight course comparison](https://github.com/satnamkhowal/jaipurengineers.com/pull/172) registers the article at /blogs/post?slug=python-course-jaipur-parcel-weight-check with metadata and an image brief. Verified official course and programming directory links and all three committed files. Six of 77 Jaipur Engineers subjects have recorded integration PRs, leaving 71. Merge, live rendering and replacement image pending.
+
+### Groot Software Frontend Development and Backend Development
+
+[Search results and partial returns guides](https://github.com/satnamkhowal/grootsoftware.com/pull/47) add two clean article routes, archive and sitemap entries, and separate hero specifications. Confirmed the official full stack internship pathway and Mansarovar office listing. Five committed files matched on readback. Seven of 77 Groot Software topics have recorded integration PRs, leaving 70. Merge, live rendering and hero production pending.
