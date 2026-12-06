@@ -186,3 +186,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Groot Academy Generative AI
 
 [Source-checking exercise](https://github.com/satnamkhowal/grootacademy.com/pull/992) expands the registered /blogs/generative-ai-tools-career-guide-jaipur/ article. Verified the official Jaipur programme listing and matched all three committed files including the hero brief. Covers Generative AI. AI Productivity Tools and the previously identified Data Science Python and Machine Learning Python topics remain separate. Merge, live rendering and replacement hero pending.
+
+### Jaipur Engineers Core Java and JavaScript Development
+
+[Workshop waitlist and reading timer](https://github.com/satnamkhowal/jaipurengineers.com/pull/173) registers two new course comparisons at /blogs/post?slug=core-java-waitlist-jaipur and /blogs/post?slug=javascript-reading-timer-jaipur. Confirmed the Jaipur course pages and verified four committed files including two hero specifications. Eight of 77 topics now have recorded integration PRs, leaving 69. Merge, live rendering and replacement images pending.
