@@ -170,3 +170,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Groot Software Frontend Development and Backend Development
 
 [Search results and partial returns guides](https://github.com/satnamkhowal/grootsoftware.com/pull/47) add two clean article routes, archive and sitemap entries, and separate hero specifications. Confirmed the official full stack internship pathway and Mansarovar office listing. Five committed files matched on readback. Seven of 77 Groot Software topics have recorded integration PRs, leaving 70. Merge, live rendering and hero production pending.
+
+### Forsk Technologies DevOps and SQL
+
+[Release rehearsal and unanswered enquiries](https://github.com/satnamkhowal/forsktechnologies.com/pull/35) registers both planned subjects in the archive and sitemap. Verified all five files against the commit and the local software development source. Seven of 77 subjects now have recorded integration PRs across software testing, frontend, backend, Docker, Linux, DevOps and SQL. Seventy remain to reconcile or integrate, including the previously noted separate full stack branch. Merge, live rendering and hero production pending.
