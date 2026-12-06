@@ -194,3 +194,7 @@ Expanded the indexed [Excel payment audit](talta-software/marketing/jaipur-cours
 ### Mango Engineers JavaScript Development and React Frontend
 
 [Shift planner and colour swatch guides](https://github.com/satnamkhowal/mangoengineers.com/pull/796) registers both planned subjects in the Journal with clean routes. Verified four committed files and the official Jaipur React and full stack pages. JavaScript links to the full stack pathway. Ten of 77 Mango topics have integration PRs, leaving 67. Merge, live render and replacement hero images pending.
+
+### Groot Software SQL and Software Testing
+
+[PR 48](https://github.com/satnamkhowal/grootsoftware.com/pull/48) registers `/blog/sql-split-payment-project-jaipur/` and `/blog/software-testing-reschedule-project-jaipur/` in blog.html and sitemap.xml. Verified both articles, both Markdown hero briefs and both discovery files against commit `4673a1c44885524b4b446bd4f51ff702267527ce`. Nine of 77 subjects have recorded integration work, leaving 68. PR open. Live rendering and hero production pending.
