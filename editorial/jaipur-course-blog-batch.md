@@ -226,3 +226,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Clever Ape Academy Paid Ads and Web Designing
 
 [Qualified enquiries and responsive workshop guide PR](https://github.com/satnamkhowal/cleverapeacademy.com/pull/44) registers /blogs/paid-ads-course-jaipur-enquiry-quality and /blogs/web-design-course-jaipur-workshop-page in the shared PHP blog registry and sitemap. Both hero prompts include filenames and proposed asset paths. Verified five committed files at f26cbb741085ca66f9cfe9d639b4bbb8872beeb9 and unique entries in the registry and sitemap. PHP CLI unavailable; runtime rendering, merge and image production pending. Ten of 77 subjects have recorded integration PRs, leaving 67.
+
+### Forsk Technologies Python Programming and Data Analytics Python
+
+[Stock reservation and returns analysis guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/38) add /blog/python-course-jaipur-stock-reservation/ and /blog/python-data-analytics-course-jaipur-return-rates/ in the normal archive and sitemap. Five committed files verified at c9604371cd633d71364c6ad8b8b7f639de171556, including paired hero prompts. Verified the Mansarovar office locality on the official Jaipur software company page. Thirteen of 77 planned subjects now have recorded integration PRs, leaving 64. Merge, live rendering and image production pending.
