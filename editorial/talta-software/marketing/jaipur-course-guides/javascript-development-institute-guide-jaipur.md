@@ -1,23 +1,25 @@
 ---
-title: "How to Evaluate a JavaScript Development Project Course in Jaipur"
-description: "Calculate a shopping basket in JavaScript. Use this practical to compare JavaScript Development training in Jaipur and assess the feedback you receive during a demo."
+title: "Choosing a JavaScript Course in Jaipur with a Shopping Basket Demo"
+description: "Test a JavaScript course demo in Jaipur with a basket that handles quantities, discounts and rounding. Compare the result against a hand-calculated receipt."
 slug: javascript-development-institute-guide-jaipur
 ---
 
-# How to Evaluate a JavaScript Development Project Course in Jaipur
+# Choosing a JavaScript Course in Jaipur with a Shopping Basket Demo
 
-Write down how currency is rounded before comparing two totals. When comparing JavaScript Development courses in Jaipur, use one small piece of work to see how a trainer explains that distinction.
+Imagine a Jaipur stationery shop selling two notebooks at ₹49.50 each and a pen at ₹10. A practice voucher takes ten percent off notebooks only. Before building the interface, write the expected receipt on paper. The notebook subtotal is ₹99, the discount is ₹9.90 and the customer pays ₹99.10 including the pen. This receipt gives you a simple way to compare JavaScript course demos even if each instructor uses a different interface.
 
-## Calculate a shopping basket in JavaScript
+## Separate pricing from the buttons
 
-Try a zero quantity, a blank field and a decimal price. Write down the expected totals first, then explain how the program distinguishes invalid input from zero.
+Give each product a stable identifier and store its price in paise. Write a function that accepts basket quantities and voucher status and returns line totals, discount and amount due. Render those results on the page. If a click handler subtracts a discount directly from the displayed total, applying the voucher twice can reduce the price twice. Recalculate from the current basket each time.
 
-## Define the review before starting
+Change the notebook quantity from two to one with the voucher active. The expected total is ₹54.55. Remove the notebook entirely and the pen should still cost ₹10. Ask what the page should do while someone clears a quantity field to type a new number. Treating that brief empty state as a confirmed removal can make the input disappear under the customer's cursor.
 
-Agree on one outcome a project reviewer can observe. Write down the starting example and one variation that could change the result. Use the practical below to find out whether your criteria are precise enough.
+## Expose a rounding decision
 
-## Review a change request
+Try a notebook priced at ₹49.95. Ten percent is 499.5 paise. Agree on a rounding rule before writing the assertion. Rounding a half-paise discount up for each of two notebooks gives a ₹10 discount. Applying ten percent once to the combined ₹99.90 gives ₹9.99. Both calculations can be implemented consistently, but only the agreed rule belongs on the receipt. Record the rule alongside the example.
 
-After the first review, ask a partner to change a single requirement. Identify which assumptions, deliverables and checks need revision. Use this discussion to compare how prospective Jaipur courses teach project changes and assess individual contributions.
+## What to take away from the demo
 
-[Talta Software](https://taltasoftware.com/)
+Ask to operate the basket using only the keyboard. Change a quantity, apply the voucher and find the updated amount without losing your place. For your portfolio, keep the pricing function, four expected receipts and a short explanation of the rounding choice. When visiting a Jaipur institute, ask whether a mentor will review those decisions as well as the finished screen.
+
+[Explore another Talta Software project exercise](python-programming-institute-guide-jaipur.md).
