@@ -246,3 +246,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Coding School Docker and Linux Fundamentals
 
 [Dockerfile build comparison and Linux log analysis](https://github.com/satnamkhowal/forsk-coding-school/pull/311) refresh /blog/dockerfile-basics-for-building-application-images/ and /blog/linux-commands-every-developer-should-know/ in place. Both have exactly one indexable registry entry. Preserved archive titles and clean canonicals, revised the page meta descriptions and provided two Markdown hero prompts targeting existing image paths. Verified all four files at 55122c4abe3e1d6c56d74a1073fd808679af4d27. The official Docker course and Shyam Nagar contact page supply local context. Fourteen of 77 topics have recorded integration PRs; 63 remain. Merge, live rendering and replacement images pending.
+
+### Mango Engineers Docker and Linux Fundamentals
+
+[Configuration comparison and workshop file lists](https://github.com/satnamkhowal/mangoengineers.com/pull/851) registers /blog/docker-course-jaipur-config-demo/ and /blog/linux-course-jaipur-file-comparison/ with the Journal. Verified all five files at 5ce142ecd5a5728107c862f936f40fd706495a23, paired the route wrappers with the JSON entries and checked the official Jaipur course links. The existing shared illustration is temporary pending both Markdown hero briefs. Twelve of 77 subjects have recorded integration PRs, leaving 65. Merge and live rendering pending.
