@@ -278,3 +278,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies English Speaking and Personality Development
 
 [Client handover and project disagreement exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/44) add /blog/spoken-english-course-jaipur/ and /blog/personality-development-course-jaipur/ on top of PR #43. Verified six files at 152e2047021583ca2aea8a71f54d6ced96dbdc2d, including blog index, sitemap and both Markdown hero prompts. 26 of 77 subjects have recorded integration PRs, leaving 51. Merge, live checks and hero production pending.
+
+### Forsk Technologies Web Designing and Graphic Design
+
+[Mobile timetable and print proof exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/45) add /blog/web-design-course-jaipur/ and /blog/graphic-design-course-jaipur/ on top of PR #44. Verified six files at 3745846ced464218874ed6769aa97474b190ea99, including blog index, sitemap and both Markdown hero prompts. 28 of 77 subjects have recorded integration PRs, leaving 49. Merge, live checks and hero production pending.
