@@ -266,3 +266,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Advanced Excel and Power BI
 
 [Supplier reconciliation and delivery rate guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/41) stacked on PR #40. Routes /blog/advanced-excel-course-jaipur/ and /blog/power-bi-course-jaipur/ registered in blog.html and sitemap.xml. Six files verified at 7c59c1519cb5e843dd517e9a4bc6e02a4403e190, including both hero briefs. 19 of 77 subjects have recorded integration PRs; 58 remain. Merge, live page checks and hero production pending.
+
+### Forsk Technologies Kubernetes and Cloud Computing AWS
+
+[Readiness rollout and S3 catalogue recovery](https://github.com/satnamkhowal/forsktechnologies.com/pull/42) adds /blog/kubernetes-course-jaipur/ and /blog/aws-cloud-course-jaipur/ to the archive and sitemap on top of PR #41. Six committed files verified at 7a1d189c277584d764c790ddda9dea2b9e185379, including the Markdown hero briefs. 21 of 77 subjects have recorded integration PRs, leaving 56. Merge, live checks and hero production pending.
