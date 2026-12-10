@@ -274,3 +274,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies C Programming, C++ Programming and Data Structures Algorithms
 
 [Meter readings, equipment checkout and dispatch queue exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/43) add /blog/c-programming-course-jaipur/, /blog/cpp-programming-course-jaipur/ and /blog/data-structures-algorithms-course-jaipur/ on top of PR #42. Verified all eight files at fafa291aed46302d85f934c4fbe6d8b55d0e586f, including index, sitemap and three Markdown hero briefs. 24 of 77 subjects have recorded integration PRs, leaving 53. Merge, live checks and hero images pending.
+
+### Forsk Technologies English Speaking and Personality Development
+
+[Client handover and project disagreement exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/44) add /blog/spoken-english-course-jaipur/ and /blog/personality-development-course-jaipur/ on top of PR #43. Verified six files at 152e2047021583ca2aea8a71f54d6ced96dbdc2d, including blog index, sitemap and both Markdown hero prompts. 26 of 77 subjects have recorded integration PRs, leaving 51. Merge, live checks and hero production pending.
