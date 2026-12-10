@@ -254,3 +254,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Groot Academy Cloud Computing AWS and DevOps
 
 [Versioned timetable recovery and release rollback](https://github.com/satnamkhowal/grootacademy.com/pull/993) updates /blogs/cloud-computing-aws-career-guide-jaipur/ and /blogs/devops-ci-cd-career-guide-jaipur/ in place. Registry metadata and both hero prompts included. All five files matched at a12a41f7a6a5c1d9a5e5d9f5235667372d1e9342. Verified official Jaipur AWS curriculum and course enquiry destination. These two subjects now have integration PR coverage. The rest of the course matrix and the separate full-stack audience series remain tracked above; merge, production rendering and replacement images pending.
+
+### Clever Ape Academy Generative AI and AI Productivity Tools
+
+[Product description review and campaign handoff exercises](https://github.com/satnamkhowal/cleverapeacademy.com/pull/49) register /blogs/generative-ai-course-jaipur-product-copy and /blogs/ai-productivity-course-jaipur-campaign-handoff in the normal blog index and sitemap. Verified the Jaipur AI marketing course route and checked six files at 1e1a44170f481b331848ce86a7cf10d672422fff, including two Markdown image briefs. Twelve of 77 subjects have recorded integration PRs, leaving 65. Merge, live rendering and hero production pending.
