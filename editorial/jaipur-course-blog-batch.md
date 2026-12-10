@@ -258,3 +258,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Clever Ape Academy Generative AI and AI Productivity Tools
 
 [Product description review and campaign handoff exercises](https://github.com/satnamkhowal/cleverapeacademy.com/pull/49) register /blogs/generative-ai-course-jaipur-product-copy and /blogs/ai-productivity-course-jaipur-campaign-handoff in the normal blog index and sitemap. Verified the Jaipur AI marketing course route and checked six files at 1e1a44170f481b331848ce86a7cf10d672422fff, including two Markdown image briefs. Twelve of 77 subjects have recorded integration PRs, leaving 65. Merge, live rendering and hero production pending.
+
+### Forsk Technologies Spring Framework Java and Spring Boot Java
+
+[Courier pricing and pickup booking exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/40) register /blog/spring-framework-course-jaipur/ and /blog/spring-boot-course-jaipur/ in blog.html and sitemap.xml. Verified all six committed files at ff74ae0b9d78d61fcf11c6f2a4357cea154fe671, including two Markdown hero briefs. Jaipur office details checked against the official software company page. Seventeen of 77 subjects now have integration PR coverage, leaving 60. Merge, live rendering and hero production pending.
