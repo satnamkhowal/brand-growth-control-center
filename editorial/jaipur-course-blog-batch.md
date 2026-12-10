@@ -250,3 +250,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Mango Engineers Docker and Linux Fundamentals
 
 [Configuration comparison and workshop file lists](https://github.com/satnamkhowal/mangoengineers.com/pull/851) registers /blog/docker-course-jaipur-config-demo/ and /blog/linux-course-jaipur-file-comparison/ with the Journal. Verified all five files at 5ce142ecd5a5728107c862f936f40fd706495a23, paired the route wrappers with the JSON entries and checked the official Jaipur course links. The existing shared illustration is temporary pending both Markdown hero briefs. Twelve of 77 subjects have recorded integration PRs, leaving 65. Merge and live rendering pending.
+
+### Groot Academy Cloud Computing AWS and DevOps
+
+[Versioned timetable recovery and release rollback](https://github.com/satnamkhowal/grootacademy.com/pull/993) updates /blogs/cloud-computing-aws-career-guide-jaipur/ and /blogs/devops-ci-cd-career-guide-jaipur/ in place. Registry metadata and both hero prompts included. All five files matched at a12a41f7a6a5c1d9a5e5d9f5235667372d1e9342. Verified official Jaipur AWS curriculum and course enquiry destination. These two subjects now have integration PR coverage. The rest of the course matrix and the separate full-stack audience series remain tracked above; merge, production rendering and replacement images pending.
