@@ -262,3 +262,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Spring Framework Java and Spring Boot Java
 
 [Courier pricing and pickup booking exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/40) register /blog/spring-framework-course-jaipur/ and /blog/spring-boot-course-jaipur/ in blog.html and sitemap.xml. Verified all six committed files at ff74ae0b9d78d61fcf11c6f2a4357cea154fe671, including two Markdown hero briefs. Jaipur office details checked against the official software company page. Seventeen of 77 subjects now have integration PR coverage, leaving 60. Merge, live rendering and hero production pending.
+
+### Forsk Technologies Advanced Excel and Power BI
+
+[Supplier reconciliation and delivery rate guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/41) stacked on PR #40. Routes /blog/advanced-excel-course-jaipur/ and /blog/power-bi-course-jaipur/ registered in blog.html and sitemap.xml. Six files verified at 7c59c1519cb5e843dd517e9a4bc6e02a4403e190, including both hero briefs. 19 of 77 subjects have recorded integration PRs; 58 remain. Merge, live page checks and hero production pending.
