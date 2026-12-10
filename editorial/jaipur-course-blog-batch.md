@@ -270,3 +270,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Kubernetes and Cloud Computing AWS
 
 [Readiness rollout and S3 catalogue recovery](https://github.com/satnamkhowal/forsktechnologies.com/pull/42) adds /blog/kubernetes-course-jaipur/ and /blog/aws-cloud-course-jaipur/ to the archive and sitemap on top of PR #41. Six committed files verified at 7a1d189c277584d764c790ddda9dea2b9e185379, including the Markdown hero briefs. 21 of 77 subjects have recorded integration PRs, leaving 56. Merge, live checks and hero production pending.
+
+### Forsk Technologies C Programming, C++ Programming and Data Structures Algorithms
+
+[Meter readings, equipment checkout and dispatch queue exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/43) add /blog/c-programming-course-jaipur/, /blog/cpp-programming-course-jaipur/ and /blog/data-structures-algorithms-course-jaipur/ on top of PR #42. Verified all eight files at fafa291aed46302d85f934c4fbe6d8b55d0e586f, including index, sitemap and three Markdown hero briefs. 24 of 77 subjects have recorded integration PRs, leaving 53. Merge, live checks and hero images pending.
