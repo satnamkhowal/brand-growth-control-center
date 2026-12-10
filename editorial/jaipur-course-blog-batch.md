@@ -238,3 +238,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Groot Software Linux Fundamentals and Docker
 
 [Report paths and persistent reports](https://github.com/satnamkhowal/grootsoftware.com/pull/50) registers /blog/linux-course-jaipur-report-files/ and /blog/docker-course-jaipur-persistent-reports/ in the engineering guide index and sitemap. Verified all five files at b7df77cbd94495c0a3e26204df7b022ef22beb59 including Markdown image prompts. Official branch listing confirms the Mansarovar office. Thirteen of 77 planned subjects now have recorded integration PRs, leaving 64. Merge, live rendering and hero production pending.
+
+### Jaipur Engineers C Programming and C++ Programming
+
+[Sensor log and library loans](https://github.com/satnamkhowal/jaipurengineers.com/pull/180) registers the two guides in blogs/custom-posts.php with native canonical routes /blogs/post?slug=c-course-jaipur-sensor-readings and /blogs/post?slug=cpp-course-jaipur-library-loans. Verified official C and C++ Jaipur course destinations and all five files at cb9f2285c7bb62c71e5be62b524c0c43e91938a0. Separate Markdown hero briefs included. Ten of 77 planned subjects have recorded integration PRs; 67 remain. Merge, live rendering and replacement images pending.
