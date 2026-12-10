@@ -234,3 +234,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies JPA Java and Hibernate Java
 
 [Work-order concurrency and dispatch query-count articles](https://github.com/satnamkhowal/forsktechnologies.com/pull/39) register /blog/jpa-course-jaipur-concurrent-edits/ and /blog/hibernate-course-jaipur-query-count/ in the normal blog archive and sitemap. All five files matched at 5969f5313b49990b4029283fa579e7cf4a89c8ec, including the Markdown hero specifications. Verified Mansarovar office locality against the official Jaipur software company listing. Fifteen of 77 subjects have recorded integration PRs, leaving 62. Merge, live rendering and hero production pending.
+
+### Groot Software Linux Fundamentals and Docker
+
+[Report paths and persistent reports](https://github.com/satnamkhowal/grootsoftware.com/pull/50) registers /blog/linux-course-jaipur-report-files/ and /blog/docker-course-jaipur-persistent-reports/ in the engineering guide index and sitemap. Verified all five files at b7df77cbd94495c0a3e26204df7b022ef22beb59 including Markdown image prompts. Official branch listing confirms the Mansarovar office. Thirteen of 77 planned subjects now have recorded integration PRs, leaving 64. Merge, live rendering and hero production pending.
