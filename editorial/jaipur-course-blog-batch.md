@@ -290,3 +290,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Google Ads and Social Media Marketing
 
 [Search intent and product announcement exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/47) add /blog/google-ads-course-jaipur/ and /blog/social-media-marketing-course-jaipur/ on top of PR #46. Verified six files at dafa5f4f7b89b775f742287b4732ea0f92477375, including archive, sitemap and two Markdown hero briefs. 32 of 77 subjects have recorded integration PRs, leaving 45. Merge, live checks and hero production pending.
+
+### Forsk Technologies SEO and Paid Ads
+
+[Software help page audit and qualified lead exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/48) add /blog/seo-course-jaipur/ and /blog/paid-ads-course-jaipur/ on top of PR #47. Verified six files at 5d17ff98284a9e8a91daa9dc9f6d94d7b83aea78, including archive, sitemap and both Markdown hero briefs. 34 of 77 subjects have recorded integration PRs, leaving 43. Merge, live checks and hero production pending.
