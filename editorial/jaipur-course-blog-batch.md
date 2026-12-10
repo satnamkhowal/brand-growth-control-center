@@ -230,3 +230,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Python Programming and Data Analytics Python
 
 [Stock reservation and returns analysis guides](https://github.com/satnamkhowal/forsktechnologies.com/pull/38) add /blog/python-course-jaipur-stock-reservation/ and /blog/python-data-analytics-course-jaipur-return-rates/ in the normal archive and sitemap. Five committed files verified at c9604371cd633d71364c6ad8b8b7f639de171556, including paired hero prompts. Verified the Mansarovar office locality on the official Jaipur software company page. Thirteen of 77 planned subjects now have recorded integration PRs, leaving 64. Merge, live rendering and image production pending.
+
+### Forsk Technologies JPA Java and Hibernate Java
+
+[Work-order concurrency and dispatch query-count articles](https://github.com/satnamkhowal/forsktechnologies.com/pull/39) register /blog/jpa-course-jaipur-concurrent-edits/ and /blog/hibernate-course-jaipur-query-count/ in the normal blog archive and sitemap. All five files matched at 5969f5313b49990b4029283fa579e7cf4a89c8ec, including the Markdown hero specifications. Verified Mansarovar office locality against the official Jaipur software company listing. Fifteen of 77 subjects have recorded integration PRs, leaving 62. Merge, live rendering and hero production pending.
