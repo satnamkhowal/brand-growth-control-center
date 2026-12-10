@@ -242,3 +242,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Jaipur Engineers C Programming and C++ Programming
 
 [Sensor log and library loans](https://github.com/satnamkhowal/jaipurengineers.com/pull/180) registers the two guides in blogs/custom-posts.php with native canonical routes /blogs/post?slug=c-course-jaipur-sensor-readings and /blogs/post?slug=cpp-course-jaipur-library-loans. Verified official C and C++ Jaipur course destinations and all five files at cb9f2285c7bb62c71e5be62b524c0c43e91938a0. Separate Markdown hero briefs included. Ten of 77 planned subjects have recorded integration PRs; 67 remain. Merge, live rendering and replacement images pending.
+
+### Forsk Coding School Docker and Linux Fundamentals
+
+[Dockerfile build comparison and Linux log analysis](https://github.com/satnamkhowal/forsk-coding-school/pull/311) refresh /blog/dockerfile-basics-for-building-application-images/ and /blog/linux-commands-every-developer-should-know/ in place. Both have exactly one indexable registry entry. Preserved archive titles and clean canonicals, revised the page meta descriptions and provided two Markdown hero prompts targeting existing image paths. Verified all four files at 55122c4abe3e1d6c56d74a1073fd808679af4d27. The official Docker course and Shyam Nagar contact page supply local context. Fourteen of 77 topics have recorded integration PRs; 63 remain. Merge, live rendering and replacement images pending.
