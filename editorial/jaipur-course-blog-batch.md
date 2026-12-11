@@ -302,3 +302,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies React Native Development and Mobile Application Development
 
 [Cross-platform returns and visitor pass exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/50) add /blog/react-native-course-jaipur/ and /blog/mobile-app-development-course-jaipur/ on top of PR #49. Verified six files at f1f23325fb23126dd61ab4e7f5ac6478c49c90ca, including blog index, sitemap and both Markdown hero briefs. 38 of 77 subjects have recorded integration PRs, leaving 39. Merge, live checks and hero production pending.
+
+### Forsk Technologies Angular Frontend Development and Vue Frontend Development
+
+[Leave-request validation and fabric shortlist exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/51) add /blog/angular-course-jaipur/ and /blog/vue-course-jaipur/ on top of PR #50. Verified six files at 3e69bce4ecd57c4fa22ffef7b50045167e348e00, including archive, sitemap and both Markdown hero briefs. 40 of 77 subjects have recorded integration PRs, leaving 37. Merge, live checks and hero production pending.
