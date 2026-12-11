@@ -306,3 +306,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Angular Frontend Development and Vue Frontend Development
 
 [Leave-request validation and fabric shortlist exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/51) add /blog/angular-course-jaipur/ and /blog/vue-course-jaipur/ on top of PR #50. Verified six files at 3e69bce4ecd57c4fa22ffef7b50045167e348e00, including archive, sitemap and both Markdown hero briefs. 40 of 77 subjects have recorded integration PRs, leaving 37. Merge, live checks and hero production pending.
+
+### Forsk Technologies Next.js Development and Node.js Backend Development
+
+[Workshop directory and supplier import exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/52) add /blog/nextjs-course-jaipur/ and /blog/nodejs-course-jaipur/ on top of PR #51. Verified six files at 3feeb6eaa75f48f4eb2af6b8298f3133845404af, including archive, sitemap and both Markdown hero briefs. 42 of 77 subjects have recorded integration PRs, leaving 35. Merge, live checks and hero production pending.
