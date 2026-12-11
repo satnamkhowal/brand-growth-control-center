@@ -318,3 +318,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Generative AI and AI Productivity Tools
 
 [Support desk evaluation and project handover exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/54) add /blog/generative-ai-course-jaipur/ and /blog/ai-productivity-tools-course-jaipur/ on top of PR #53. Verified six files at 550786b568f57e80a200e6dca000c20c9f546486, including unique archive and sitemap links and both Markdown hero briefs. 46 of 77 subjects have recorded integration PRs, leaving 31. Merge, live checks and hero production pending.
+
+### Forsk Technologies Data Science Python and Machine Learning Python
+
+[Support response times and late order prediction](https://github.com/satnamkhowal/forsktechnologies.com/pull/55) add /blog/python-data-science-course-jaipur/ and /blog/python-machine-learning-course-jaipur/ on top of PR #54. Verified six files at 89b959d734fab8a9a44f825032bcf62a0a2c044c, including unique archive and sitemap links and both Markdown hero briefs. 48 of 77 subjects have recorded integration PRs, leaving 29 including the combined Data Science Machine Learning subject. Merge, live checks and hero production pending.
