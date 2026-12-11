@@ -1,0 +1,10 @@
+# 12 December 2026 · Course exercises
+
+[Previous checkpoint](2026-12-12-practical-course-projects.md) · [77-subject backlog](https://github.com/satnamkhowal/brand-growth-control-center/blob/seo/jaipur-course-blog-batch/editorial/jaipur-course-blog-batch.md)
+
+- [Full Stack API Project in Jaipur 2027: Cursor Pagination for a Workshop List](https://jaipurengineers.com/blogs/post?slug=cursor-pagination-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/cursor-pagination-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/693983e1e41e0b97753c316b5ac66a785b853730)
+- [Python Portfolio Project in Jaipur 2027: Reconcile Stock Counts](https://grootacademy.com/blogs/python-stock-reconciliation-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-stock-reconciliation-jaipur-2027/images/python-stock-reconciliation-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/07b7f15f69873068a0987274a5e6c2777b2ff18b)
+- [JavaScript Project in Jaipur 2027: Build a Stopwatch That Resumes](https://forskcodingschool.com/blog/javascript-stopwatch-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-stopwatch-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/7a8a4b9c4fb5a3ca8bd54d18addd960d0bfe0b75)
+- [Email Marketing Project in Jaipur 2027: Test Two Workshop Subject Lines](https://cleverapeacademy.com/blogs/email-subject-test-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/email-subject-test-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/4b03133544b6b358ce1b899a5bc2cebd728fed5d)
+
+Each brand added one article on main, bringing recorded main totals to 11 per priority site. Nine per brand outstanding this run. Zero confirmed live per brand in these checkpoints. PHP lint and production rendering unverified. Four secondary queues remain open.
