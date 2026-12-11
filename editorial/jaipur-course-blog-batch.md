@@ -298,3 +298,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Android Kotlin Development and iOS Development
 
 [Offline stock count and accessible ticket exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/49) add /blog/android-kotlin-course-jaipur/ and /blog/ios-development-course-jaipur/ on top of PR #48. Verified six files at 6de29b7ea25c374e4ce48e820310e3e416054586, including archive, sitemap and both Markdown hero briefs. 36 of 77 subjects have recorded integration PRs, leaving 41. Merge, live checks and hero production pending.
+
+### Forsk Technologies React Native Development and Mobile Application Development
+
+[Cross-platform returns and visitor pass exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/50) add /blog/react-native-course-jaipur/ and /blog/mobile-app-development-course-jaipur/ on top of PR #49. Verified six files at f1f23325fb23126dd61ab4e7f5ac6478c49c90ca, including blog index, sitemap and both Markdown hero briefs. 38 of 77 subjects have recorded integration PRs, leaving 39. Merge, live checks and hero production pending.
