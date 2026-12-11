@@ -1,0 +1,10 @@
+# 12 December 2026 · Course portfolio exercises
+
+[Previous checkpoint](2026-12-12-course-experiments.md)
+
+- [Full Stack Portfolio Project in Jaipur 2027: Accessible Form Errors](https://jaipurengineers.com/blogs/post?slug=accessible-form-errors-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/accessible-form-errors-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/c27c79120eb359e36caec637359a8b570109fc7b)
+- [Python Practice in Jaipur 2027: Calculate Overlapping Shift Times](https://grootacademy.com/blogs/python-shift-overlap-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-shift-overlap-jaipur-2027/images/python-shift-overlap-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/fccad7389999fe288f7a8df5f0b70fb5c4ff7eb1)
+- [JavaScript Set Practice in Jaipur 2027: Compare Two Course Shortlists](https://forskcodingschool.com/blog/javascript-compare-shortlists-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-compare-shortlists-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/90950c5dc9d61f939b242a5413418b105b355279)
+- [Local SEO Project in Jaipur 2027: Map Workshop Keywords to Pages](https://cleverapeacademy.com/blogs/local-keyword-intent-map-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/local-keyword-intent-map-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/47e0ed2c3175371fe9c146a66f46b89602b5f3f8)
+
+One per site this batch. Each priority site has 12 recorded on main, zero confirmed live and nine outstanding against this run target. Forsk shareable filter topic already registered, skipped. Secondary queues remain open. PHP lint and public rendering unverified.
