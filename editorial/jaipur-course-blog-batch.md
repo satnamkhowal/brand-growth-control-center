@@ -310,3 +310,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies Next.js Development and Node.js Backend Development
 
 [Workshop directory and supplier import exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/52) add /blog/nextjs-course-jaipur/ and /blog/nodejs-course-jaipur/ on top of PR #51. Verified six files at 3feeb6eaa75f48f4eb2af6b8298f3133845404af, including archive, sitemap and both Markdown hero briefs. 42 of 77 subjects have recorded integration PRs, leaving 35. Merge, live checks and hero production pending.
+
+### Forsk Technologies PHP Backend Development and Django Backend Development
+
+[Print quotation and repair history exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/53) add /blog/php-backend-course-jaipur/ and /blog/django-backend-course-jaipur/ on top of PR #52. Verified six files at 9f07e2c3f9a235e51ebc9e34de861ce6560f552c, including archive, sitemap and both Markdown hero briefs. 44 of 77 subjects have recorded integration PRs, leaving 33. Merge, live checks and hero production pending.
