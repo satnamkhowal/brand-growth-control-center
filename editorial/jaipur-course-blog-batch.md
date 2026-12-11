@@ -314,3 +314,7 @@ Expanded the indexed [Python delivery importer](talta-software/marketing/jaipur-
 ### Forsk Technologies PHP Backend Development and Django Backend Development
 
 [Print quotation and repair history exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/53) add /blog/php-backend-course-jaipur/ and /blog/django-backend-course-jaipur/ on top of PR #52. Verified six files at 9f07e2c3f9a235e51ebc9e34de861ce6560f552c, including archive, sitemap and both Markdown hero briefs. 44 of 77 subjects have recorded integration PRs, leaving 33. Merge, live checks and hero production pending.
+
+### Forsk Technologies Generative AI and AI Productivity Tools
+
+[Support desk evaluation and project handover exercises](https://github.com/satnamkhowal/forsktechnologies.com/pull/54) add /blog/generative-ai-course-jaipur/ and /blog/ai-productivity-tools-course-jaipur/ on top of PR #53. Verified six files at 550786b568f57e80a200e6dca000c20c9f546486, including unique archive and sitemap links and both Markdown hero briefs. 46 of 77 subjects have recorded integration PRs, leaving 31. Merge, live checks and hero production pending.
