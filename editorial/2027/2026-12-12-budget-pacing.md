@@ -1,0 +1,10 @@
+# 12 December 2026 · Database migrations, batch packing, seat maps and budget pacing
+
+[Previous checkpoint](2026-12-12-course-shortlists.md)
+
+- [Full Stack Project in Jaipur 2027: Migrate an Existing Database](https://jaipurengineers.com/blogs/post?slug=database-migration-project-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/database-migration-project-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/fa9c02e21a879b54c2f6a59dc3004c6c38fe8f65)
+- [Python Practice in Jaipur 2027: Split Orders into Packing Batches](https://grootacademy.com/blogs/python-batch-packing-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-batch-packing-jaipur-2027/images/python-batch-packing-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/46e45d5fd106474e8101aaf4b8a36be377fbd0d0)
+- [JavaScript Project in Jaipur 2027: Build a Keyboard-Friendly Seat Map](https://forskcodingschool.com/blog/javascript-seat-map-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-seat-map-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/31bc36250edd37ebc89dc52f99cbee36d24bb3c3)
+- [Digital Marketing Project in Jaipur 2027: Build an Ad Budget Pacing Sheet](https://cleverapeacademy.com/blogs/ad-budget-pacing-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/ad-budget-pacing-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/85daff5fdaf95557fc8a688407244a21b63a2139)
+
+One added per priority site, 13 recorded on main per site. All eight public URLs inaccessible to verification. Zero confirmed live per site in this record. Nine remaining per site against this batch target. Four secondary queues open. PHP lint unverified.
