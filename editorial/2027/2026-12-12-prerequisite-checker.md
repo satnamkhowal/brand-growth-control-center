@@ -1,0 +1,10 @@
+# 12 December 2026 · Prerequisites, seat allocation, colour mixing and booking lag
+
+[Previous checkpoint](2026-12-12-stock-transfers.md)
+
+- [Full Stack Project in Jaipur 2027: Build a Course Prerequisite Checker](https://jaipurengineers.com/blogs/post?slug=course-prerequisite-graph-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/course-prerequisite-graph-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/dfa391f1bc3a64540417a5bfc6e2bd33aec52625)
+- [Python Practice in Jaipur 2027: Divide Workshop Seats Fairly Among Groups](https://grootacademy.com/blogs/python-even-seat-allocation-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-even-seat-allocation-jaipur-2027/images/python-even-seat-allocation-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/deb93fa701f026127628409ebebc1db4d98691e9)
+- [JavaScript Project in Jaipur 2027: Build an RGB Colour Mixer with a Hex Readout](https://forskcodingschool.com/blog/javascript-rgb-colour-mixer-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-rgb-colour-mixer-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/3ccfd7d98bde1a563b5eeb68ed5a758c19fddbf5)
+- [Digital Marketing Analytics in Jaipur 2027: Measure the Delay from Click to Booking](https://cleverapeacademy.com/blogs/marketing-booking-lag-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/marketing-booking-lag-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/c4dc04be9b9787a1153c24828fe3cdeb895f9c69)
+
+Each site added one article, bringing each tracked main total to 20. Zero confirmed live in the tracked set per site. Nine outstanding per priority site this batch. Eight public URLs inaccessible for verification. PHP lint and public rendering unverified. Secondary brand queues open.
