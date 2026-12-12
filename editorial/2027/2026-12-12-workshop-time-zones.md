@@ -1,0 +1,10 @@
+# 12 December 2026 · Workshop time zones, pair counting, print layouts and registration funnels
+
+[Previous checkpoint](2026-12-12-api-contracts.md)
+
+- [Full Stack Project in Jaipur 2027: Schedule a Workshop Across Time Zones](https://jaipurengineers.com/blogs/post?slug=workshop-time-zones-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/workshop-time-zones-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/eafb7b10d6c10a820149c650bc8780ea4aa46e6d)
+- [Python Interview Practice in Jaipur 2027: Count Pairs with a Target Total](https://grootacademy.com/blogs/python-pair-totals-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-pair-totals-jaipur-2027/images/python-pair-totals-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/e6eb2d740e9da5d524f5df973aa95d01dd2c4e8b)
+- [JavaScript Project in Jaipur 2027: Build a Printable Workshop Pass](https://forskcodingschool.com/blog/javascript-printable-workshop-pass-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-printable-workshop-pass-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/79553f7a6842e1522d810325345c4f438b14f613)
+- [Digital Marketing Practice in Jaipur 2027: Find a Registration Funnel Leak](https://cleverapeacademy.com/blogs/marketing-funnel-leaks-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/marketing-funnel-leaks-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/f921ba8784e0d65fe7a5fb64c9dbbcf4c93c009e)
+
+One article added per priority site. Each has 17 recorded on main and zero confirmed live. Nine outstanding per site this batch. Eight public URLs inaccessible for verification. PHP lint and public rendering unverified. Secondary brand queues open.
