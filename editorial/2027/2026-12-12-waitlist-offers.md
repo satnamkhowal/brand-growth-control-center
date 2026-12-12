@@ -1,0 +1,10 @@
+# 12 December 2026 · Waitlist offers, stock coverage, table sorting and campaign break-even
+
+[Previous checkpoint](2026-12-12-room-booking.md)
+
+- [Full Stack Project in Jaipur 2027: Build a Fair Waitlist for Workshop Seats](https://jaipurengineers.com/blogs/post?slug=waitlist-seat-offers-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/waitlist-seat-offers-jaipur-2027.webp) · [main commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/a70628b0524af9963f79dd39f6b3e690fd038dd2)
+- [Python Inventory Project in Jaipur 2027: Estimate Days of Stock Remaining](https://grootacademy.com/blogs/python-stock-coverage-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-stock-coverage-jaipur-2027/images/python-stock-coverage-jaipur-2027.webp) · [main commit](https://github.com/satnamkhowal/grootacademy.com/commit/658c3434b5266733cab96187189bbb4a3c59dd7e)
+- [JavaScript Table Project in Jaipur 2027: Sort Workshop Fees Numerically](https://forskcodingschool.com/blog/javascript-sortable-fees-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-sortable-fees-jaipur-2027.webp) · [main commit](https://github.com/satnamkhowal/forsk-coding-school/commit/8c3165f28dd6ffac51f1c693b48cc8db4cfd186e)
+- [Digital Marketing Project in Jaipur 2027: Calculate Break-Even Campaign Orders](https://cleverapeacademy.com/blogs/campaign-break-even-orders-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/campaign-break-even-orders-jaipur-2027.webp) · [main commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/b27f430505627bba0fba9b38cb48aa28f5ffed4f)
+
+One article added per priority site. Cumulative 22 main-branch articles per site. Zero live-confirmed per site. All eight new production URLs and the eight previous review URLs were inaccessible to the verifier. PHP lint unavailable. Nine articles per site outstanding against this run target. Jaipur Engineers target 500 live-confirmed. Mango Engineers, Groot Software, Forsk Technologies and Talta Software queues remain open.
