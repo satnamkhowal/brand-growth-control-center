@@ -1,0 +1,10 @@
+# 12 December 2026 · Stock transfers, price changes, table totals and refund rates
+
+[Previous checkpoint](2026-12-12-receipt-snapshots.md)
+
+- [Full Stack Project in Jaipur 2027: Transfer Stock Between Two Depots](https://jaipurengineers.com/blogs/post?slug=stock-transfer-project-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/stock-transfer-project-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/0574595e67a9d89cea278d01e086620d8deda30d)
+- [Python Data Analysis in Jaipur 2027: Find Price Changes in a Daily Log](https://grootacademy.com/blogs/python-price-change-points-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-price-change-points-jaipur-2027/images/python-price-change-points-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/244d117f2db38c14d9d6a1754ec76c131ebfc99b)
+- [JavaScript Project in Jaipur 2027: Calculate Totals for Filtered Table Rows](https://forskcodingschool.com/blog/javascript-filtered-table-totals-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-filtered-table-totals-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/b899c713ebf322080d184cc55822beec6b7ea189)
+- [Digital Marketing Analytics in Jaipur 2027: Compare Campaigns After Refunds](https://cleverapeacademy.com/blogs/marketing-refund-rates-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/marketing-refund-rates-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/e96931cb291311d205a17193c12cb5cc047c1817)
+
+Each site added one article, bringing each tracked main total to 19. Zero confirmed live in the tracked set per site. Nine outstanding per priority site this batch. Eight public URLs inaccessible for verification. PHP lint and public rendering unverified. Secondary brand queues open.
