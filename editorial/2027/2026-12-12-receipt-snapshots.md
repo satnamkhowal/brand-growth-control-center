@@ -1,0 +1,10 @@
+# 12 December 2026 · Receipts, prefix sums, lap splits and channel mix
+
+[Previous checkpoint](2026-12-12-workshop-time-zones.md)
+
+- [Full Stack Project in Jaipur 2027: Keep Old Receipts Accurate After a Price Change](https://jaipurengineers.com/blogs/post?slug=receipt-snapshots-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/receipt-snapshots-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/53d5a9caf4d5323d3f6393510039e8a80d48a19e)
+- [Python Data Analysis in Jaipur 2027: Answer Range Totals with Prefix Sums](https://grootacademy.com/blogs/python-prefix-sums-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-prefix-sums-jaipur-2027/images/python-prefix-sums-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/df7d74f603380fca1efaf0597cc06a30a8d15846)
+- [JavaScript Practice in Jaipur 2027: Record Lap Splits Without Losing Time](https://forskcodingschool.com/blog/javascript-lap-splits-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-lap-splits-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/2273efa6d49e9e108d2e89f216be81b96d4145a0)
+- [Digital Marketing Analytics in Jaipur 2027: Explain a Channel Mix Shift](https://cleverapeacademy.com/blogs/marketing-channel-mix-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/marketing-channel-mix-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/acabbaedfb9d9e7338248eb9605e5207e40d520f)
+
+Each site added one article, bringing each tracked main total to 18. Zero confirmed live in the tracked set per site. Nine outstanding per priority site this batch. Eight public URLs inaccessible for verification. PHP lint and public rendering unverified. Secondary brand queues open.
