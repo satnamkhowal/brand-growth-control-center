@@ -1,0 +1,10 @@
+# 12 December 2026 · Room booking conflicts, rolling peaks, word limits and repeat buyers
+
+[Previous checkpoint](2026-12-12-prerequisite-checker.md)
+
+- [Full Stack Project in Jaipur 2027: Prevent Overlapping Room Bookings](https://jaipurengineers.com/blogs/post?slug=room-booking-conflicts-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/room-booking-conflicts-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/eb64ee1188470826eed9586c92105bf744e6ada9)
+- [Python Data Analysis in Jaipur 2027: Find the Peak in Each Three-Day Window](https://grootacademy.com/blogs/python-rolling-peaks-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-rolling-peaks-jaipur-2027/images/python-rolling-peaks-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/b7cdf57ab2b6c1c85d0c1f761d2a62798867380d)
+- [JavaScript Form Project in Jaipur 2027: Enforce a Word Limit Without Losing Text](https://forskcodingschool.com/blog/javascript-word-limit-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-word-limit-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/fcba31135b48293e2fe9ef21cfac5677ef1f8c6c)
+- [Digital Marketing Analytics in Jaipur 2027: Measure a 30-Day Repeat Buyer Rate](https://cleverapeacademy.com/blogs/marketing-repeat-buyers-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/marketing-repeat-buyers-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/302a9e11631689af895031b53eee3ca959b72e94)
+
+One new main-branch article per priority brand, 21 tracked per site. Zero live-confirmed per site. Nine outstanding per site this batch. Eight production URLs inaccessible for verification. PHP lint and public rendering unverified. Four secondary brand queues open.
