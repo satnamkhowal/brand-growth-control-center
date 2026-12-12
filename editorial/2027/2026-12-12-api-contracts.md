@@ -1,0 +1,10 @@
+# 12 December 2026 · API contracts, calendar audits, reading progress and lead quality
+
+[Previous checkpoint](2026-12-12-draft-recovery.md)
+
+- [Full Stack Project in Jaipur 2027: Test an API Contract Before the UI Breaks](https://jaipurengineers.com/blogs/post?slug=api-contract-testing-jaipur-2027) · [WebP](https://jaipurengineers.com/assets/images/blog/api-contract-testing-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/jaipurengineers.com/commit/efa0c43f68741389910d996fd90628483baae0e6)
+- [Python Data Analysis in Jaipur 2027: Find Missing Calendar Dates](https://grootacademy.com/blogs/python-calendar-date-gaps-jaipur-2027/) · [WebP](https://grootacademy.com/blogs/python-calendar-date-gaps-jaipur-2027/images/python-calendar-date-gaps-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/grootacademy.com/commit/09f0f2d4fe58432301b32e8662705ebf6639cd28)
+- [JavaScript Practice in Jaipur 2027: Measure Reading Progress on a Long Page](https://forskcodingschool.com/blog/javascript-reading-progress-jaipur-2027/) · [WebP](https://forskcodingschool.com/blog/images/javascript-reading-progress-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/forsk-coding-school/commit/0ae9cd16f375db42edcd4974efc2ff4d2ccf4210)
+- [Digital Marketing Project in Jaipur 2027: Compare Leads with a Quality Scorecard](https://cleverapeacademy.com/blogs/lead-quality-scorecard-jaipur-2027) · [WebP](https://cleverapeacademy.com/assets/images/blogs/lead-quality-scorecard-jaipur-2027.webp) · [commit](https://github.com/satnamkhowal/cleverapeacademy.com/commit/dd5ebf775a81c75bb478ddf9ef8fa5756477eb20)
+
+Each priority site added one article, reaching 16 recorded on main and zero confirmed live per site. Nine outstanding per site this batch. Groot weighted mean and Forsk dialog focus already registered and skipped. All eight public URL checks failed before rendering. PHP lint unverified. Secondary brand queues open.
