@@ -12,7 +12,7 @@ Added one substantive 2027 course project article to `satnamkhowal/jaipurenginee
 - Registry: `blogs/custom-posts.php`
 - Sitemap entry: `sitemap.xml`
 - Article commit: https://github.com/satnamkhowal/jaipurengineers.com/commit/$(await tools.mcp__GitHub__fetch_file({repository_full_name:"satnamkhowal/jaipurengineers.com",path:"blogs/articles/python-csv-data-validation-jaipur-2027.php",ref:"main"}).then(x=>x.result.sha).catch(()=> "see-main-history"))
-- Registry commit: https://github.com/satnamkhowal/jaipurengineers.com/commit/a510774b5929bc7c075472e824b496cb9acc3300
+- Registry commit: https://github.com/satnamkhowal/jaipurengineers.com/commit/54ce020213d4d8e6703f046a65aadb41bf0037c3
 - Sitemap commit: https://github.com/satnamkhowal/jaipurengineers.com/commit/8fdd37bef6c290ad38149792c9427b053939da39
 
 The content covers a defined CSV schema, UTF-8 BOM handling, duplicate detection, ISO date validation, privacy-conscious error reporting, transactional imports and test cases. Three FAQs are included.
