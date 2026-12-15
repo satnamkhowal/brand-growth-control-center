@@ -85,3 +85,51 @@ The lock registry confirms Forsk Technologies is `satnamkhowal/forsktechnologies
 5. Resolve Talta's canonical repository identity before adding it to the lock registry.
 
 **Verified output for this continuation pass:** 0 new articles published; 0 new images published; 0 article commits; 7 canonical repositories checked for open PRs; Jaipur Engineers cumulative count toward 500 not yet verifiable.
+
+
+## Scheduled continuation — 15 December 2026, 13:44 IST
+
+### Fresh GitHub state
+Repository-scoped open-PR searches were refreshed against the connected account. Results are capped at 100; treat capped totals as lower bounds.
+
+| Repository | Open PRs returned | Representative queue |
+|---|---:|---|
+| `satnamkhowal/jaipurengineers.com` | 63 | #167–173 course guides, #180 C/C++, #181–182 course FAQ, #147 enquiry/security reconciliation |
+| `satnamkhowal/grootacademy.com` | 100 (capped) | #985–995 SQL/Power BI, Python/Java, JPA, Data Science, GenAI, AWS/DevOps, internship and historical content |
+| `satnamkhowal/forsk-coding-school` | 100 (capped) | #302–311 Python/JavaScript, React/Node, Angular, PHP, C/C++, DSA, MERN, Docker/Linux; #315 image queue; #318 internship |
+| `satnamkhowal/cleverapeacademy.com` | 14 | #38–44 SEO, email/content, Ads, UI/UX, Figma/design; #49 GenAI; #41 internship |
+| `satnamkhowal/mangoengineers.com` | 100 (capped) | #857–870 catalogue/link audits, image QA and internship-claim review |
+| `satnamkhowal/grootsoftware.com` | 16 | #45–50 Python, DS/ML, frontend/backend, SQL/testing, Excel/Power BI, Linux/Docker |
+| `satnamkhowal/forsktechnologies.com` | 31 | #41–55 reporting, programming, design, marketing, mobile, frontend, backend, GenAI, Python/DS/ML |
+
+### Changed-file collision checks
+The changed-file lists were fetched for Jaipur Engineers #170–172, Groot Academy #991/#993, Forsk Coding School #309/#311, and Clever Ape Academy #44/#49. These confirm that the listed PRs touch the native registries/indexes and hero-prompt paths, not merely isolated prose. They should be reconciled before selecting overlapping topics.
+
+Examples:
+- Jaipur #172 changes `blogs/articles/python-course-jaipur-parcel-weight-check.php` and `blogs/custom-posts.php`.
+- Jaipur #171 changes React and Node article files plus the registry.
+- Groot #991 changes the shared blog registry and Data Science/Machine Learning guide.
+- Forsk #309 changes the MERN guide and `blog/blog-index.json`.
+- Clever Ape #49 changes `blogs/_blog-data.php`, two AI articles and sitemap.
+
+### Jaipur Engineers registry verification
+The default-branch `blogs/custom-posts.php` was fetched again (blob SHA `c2d5138c897014651c93c7570f2a9f4e171abeab`). It contains 47 explicit slug-key declarations in the simple structural scan. The machine-learning data-leakage slug is present and references an article file. This confirms registry presence only; it does not establish that the article is live, indexable, or included correctly in sitemap/deployment.
+
+The machine-learning article file was fetched successfully from main. Its registry image and image-alt fields are empty. Therefore the previous report's image prompt is not evidence of an uploaded image, and no direct live image URL can be supplied.
+
+### Work completed this run
+- Refreshed open PR inventories across seven canonical repositories.
+- Inspected changed-file lists for nine high-priority PRs across the four priority sites.
+- Re-fetched Jaipur Engineers registry and verified the machine-learning article's registry entry and source file.
+- No new article, image binary, registry change, sitemap change, or article commit was made in this run.
+- No new live article or image URLs were HTTP-verified.
+- Jaipur Engineers cumulative count toward 500 remains **not established**; the 47 keyed records are not a live/indexable publication count.
+
+### Blockers and next batch
+1. Reconcile the changed-file queues against main and inspect PR checks/mergeability before writing topics already represented in those PRs.
+2. Run PHP lint and compare every Jaipur registry entry with its referenced file, canonical URL, sitemap entry and live HTTP response; only then establish the 500 baseline.
+3. Image workflow is still incomplete: the ML registry has empty image fields, and the exact original logo has not been composited into a verified optimized hero asset. No image is counted.
+4. Continue the four priority sites in this order: Jaipur Engineers, Groot Academy, Forsk Coding School, Clever Ape Academy. Keep Mango and Groot Software active; Forsk Technologies remains identified as `satnamkhowal/forsktechnologies.com`.
+5. Talta Software remains absent from the canonical repository lock file; do not guess a repository.
+
+**Verified output this run:** 0 new published articles; 0 new image uploads; 0 new article commits; 7 repositories checked; 9 PR changed-file lists inspected.
