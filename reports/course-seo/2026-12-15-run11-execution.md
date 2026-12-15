@@ -63,3 +63,16 @@ Repository metadata checks confirmed default branch `main` and push permission f
 - Live article URLs verified: 0
 - PHP lint/browser render verified: 0
 - New article count toward the 500 target: 1 committed; not yet live-verified.
+
+
+## Final read-back and corrections
+
+- Article file was refined after initial commit: seven-day target labels now remain nullable until the full observation window has matured, and the FAQ keys now match the renderer's `question` / `answer` schema.
+- Final article file commit: [277d980](https://github.com/satnamkhowal/jaipurengineers.com/commit/277d980b34a874bf754cdfbfb03cc7b937127643).
+- Registry read-back SHA: `c2d5138c897014651c93c7570f2a9f4e171abeab`; the new slug is present.
+- Sitemap read-back SHA: `86c3f0e47556ed066c16ddd0244f3b7b4ad5dda0`; the new canonical URL is present.
+- Exact Jaipur Engineers logo file found: `assets/images/JaIpur Engineers logo on white background.jpg` (repository blob `4dc716bb8370b8e6efa2118e0b184bc907208506`). Existing blog image directory `assets/images/blog/` is present.
+- Direct production URL check was inaccessible to the verifier. Treat the URL as expected from the canonical renderer, not as a confirmed live 200/render.
+- No binary image upload occurred; image URL remains pending.
+- Broader open-PR search (top 100 across seven repos) surfaced additional course backlog including Jaipur Engineers #167, #166, #173; Groot Academy #976, #990, #988, #987, #983 and course audits #974–#945; Forsk Coding School #279; Clever Ape Academy #38; Mango Engineers #857, #858, #866, #865, #563, #794, #795, #860, #814, #812 and internal-link audits #782/#735/#651. Many Mango PRs are drafts/QA coordination and must not be treated as publishable articles.
+- Talta repository search returned ambiguous unrelated repositories; none was verified as the user's canonical Talta Software site.
