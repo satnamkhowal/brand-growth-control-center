@@ -8,7 +8,7 @@ Re-queried the connected GitHub repositories for open pull requests. This is an 
 
 | Repository | Open PRs returned | Course/content/SEO-related in returned page | Notes |
 |---|---:|---:|---|
-| satnamkhowal/jaipurengineers.com | 62 | 42+ | Main is the publishing target; `blogs/custom-posts.php` registry inspected. Existing 2027 entries already cover SQL cohort retention, Excel inventory reorder, Power BI funnel, Python CSV validation and multiple MERN/JavaScript project guides. |
+| satnamkhowal/jaipurengineers.com | 62 | Not counted in this pass | Main is the publishing target; `blogs/custom-posts.php` registry inspected. Existing 2027 entries already cover SQL cohort retention, Excel inventory reorder, Power BI funnel, Python CSV validation and multiple MERN/JavaScript project guides. |
 | satnamkhowal/grootacademy.com | 100 (cap) | 75 | Large existing backlog; includes #995 Java full-stack retrospective, #994 internship pathways, #990 Flutter audit, #989 accessible forms draft, #988 C lab roadmap, #987 JPA audit, #983 Spring Boot audit, #978 Full Stack institute draft, #976 staged Full Stack batch. |
 | satnamkhowal/forsk-coding-school | 100 (cap) | 36 | Correct connected repository name confirmed. Relevant work includes #311 Docker/Linux, #309 MERN, #308 DSA, #307 C/C++, #305 PHP and #304 Angular. |
 | satnamkhowal/cleverapeacademy.com | 14 | 11 | Existing coverage includes #49 Generative AI, #44 paid ads/web design, #43 UI/UX, #42 Figma/graphic design, #40 Google Ads/social media, #39 email/content marketing, #38 SEO course comparison. |
