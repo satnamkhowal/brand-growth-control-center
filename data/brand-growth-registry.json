@@ -12,18 +12,132 @@
     "hourly_reporting": true
   },
   "brands": [
-    {"brand":"Groot Academy","domain":"grootacademy.com","repository":"satnamkhowal/grootacademy.com","holder":"satnamkhowal","status":"verified","priority":"P0"},
-    {"brand":"Clever Ape Academy","domain":"cleverapeacademy.com","repository":"satnamkhowal/cleverapeacademy.com","holder":"satnamkhowal","status":"verified","priority":"P0"},
-    {"brand":"Jaipur Engineers","domain":"jaipurengineers.com","repository":"satnamkhowal/jaipurengineers.com","holder":"satnamkhowal","status":"verified","priority":"P0"},
-    {"brand":"Forsk Coding School","domain":"forskcodingschool.com","repository":"satnamkhowal/forsk-coding-school","holder":"satnamkhowal","status":"verified","priority":"P0"},
-    {"brand":"Mango Engineers","domain":"mangoengineers.com","repository":"satnamkhowal/mangoengineers.com","holder":"satnamkhowal","status":"verified","priority":"P1"},
-    {"brand":"Groot Software","domain":"grootsoftware.com","repository":"satnamkhowal/grootsoftware.com","holder":"satnamkhowal","status":"verified","priority":"P1"},
-    {"brand":"Forsk Technologies","domain":"forsktechnologies.com","repository":"satnamkhowal/forsktechnologies.com","holder":"satnamkhowal","status":"verified","priority":"P1"},
-    {"brand":"Disha Computer Classes","domain":"dishacomputerclasses.com","repository":"satnamkhowal/dishacomputerclasses.com","holder":"satnamkhowal","status":"verified","priority":"P1"},
-    {"brand":"CadMate India","domain":"cadmateindia.com","repository":"satnamkhowal/cadmateindia.com","holder":"satnamkhowal","status":"verified","priority":"P1"},
-    {"brand":"Swiggy Wala","domain":"swiggywala.com","repository":"satnamkhowal/swiggy-wala-new-website","holder":"satnamkhowal","status":"verified","priority":"P1","notes":"Domain/repository association recorded from owner instruction; verify live canonical URL during audit."},
-    {"brand":"Trusted Cab in Jaipur","domain":"trustedcabinjaipur.com","repository":"satnamkhowal/Trusted-Cab-IN-jaipur-","holder":"satnamkhowal","status":"verified","priority":"P1","notes":"Verify exact live domain and canonical URL during audit."},
-    {"brand":"Hosh Technologies","domain":null,"repository":null,"holder":"satnamkhowal","status":"pending_repository_verification","priority":"P2"},
-    {"brand":"Bisa Computer Classes","domain":null,"repository":null,"holder":"satnamkhowal","status":"pending_repository_verification","priority":"P2"}
-  ]
+    {
+      "brand": "Groot Academy",
+      "domain": "grootacademy.com",
+      "repository": "satnamkhowal/grootacademy.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P0"
+    },
+    {
+      "brand": "Clever Ape Academy",
+      "domain": "cleverapeacademy.com",
+      "repository": "satnamkhowal/cleverapeacademy.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P0"
+    },
+    {
+      "brand": "Jaipur Engineers",
+      "domain": "jaipurengineers.com",
+      "repository": "satnamkhowal/jaipurengineers.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P0"
+    },
+    {
+      "brand": "Forsk Coding School",
+      "domain": "forskcodingschool.com",
+      "repository": "satnamkhowal/forsk-coding-school",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P0"
+    },
+    {
+      "brand": "Mango Engineers",
+      "domain": "mangoengineers.com",
+      "repository": "satnamkhowal/mangoengineers.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1"
+    },
+    {
+      "brand": "Groot Software",
+      "domain": "grootsoftware.com",
+      "repository": "satnamkhowal/grootsoftware.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1"
+    },
+    {
+      "brand": "Forsk Technologies",
+      "domain": "forsktechnologies.com",
+      "repository": "satnamkhowal/forsktechnologies.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1",
+      "verification": {
+        "verified_on": "2026-12-18",
+        "evidence": [
+          "satnamkhowal/forsktechnologies.com",
+          "README.md identifies standalone HTML website",
+          "index.html contains Techco template title requiring SEO branding audit"
+        ],
+        "latest_commit": "89950f0072cb36c6d71c57420cbde7e6f440e1e0",
+        "deployments_api_count": 0
+      }
+    },
+    {
+      "brand": "Disha Computer Classes",
+      "domain": "dishacomputerclasses.com",
+      "repository": "satnamkhowal/dishacomputerclasses.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1",
+      "verification": {
+        "verified_on": "2026-12-18",
+        "evidence": [
+          "satnamkhowal/dishacomputerclasses.com",
+          "README-INSTALL.md names Disha Computer Classes and canonical hosting URL",
+          "index.php contains canonical https://dishacomputerclasses.com/ and Disha SEO title"
+        ],
+        "latest_commit": "c7576bdab82dc56e46ead2fac8ad436ca158b206",
+        "deployments_api_count": 0
+      }
+    },
+    {
+      "brand": "CadMate India",
+      "domain": "cadmateindia.com",
+      "repository": "satnamkhowal/cadmateindia.com",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1"
+    },
+    {
+      "brand": "Swiggy Wala",
+      "domain": "swiggywala.com",
+      "repository": "satnamkhowal/swiggy-wala-new-website",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1",
+      "notes": "Domain/repository association recorded from owner instruction; verify live canonical URL during audit."
+    },
+    {
+      "brand": "Trusted Cab in Jaipur",
+      "domain": "trustedcabinjaipur.com",
+      "repository": "satnamkhowal/Trusted-Cab-IN-jaipur-",
+      "holder": "satnamkhowal",
+      "status": "verified",
+      "priority": "P1",
+      "notes": "Verify exact live domain and canonical URL during audit."
+    },
+    {
+      "brand": "Hosh Technologies",
+      "domain": null,
+      "repository": null,
+      "holder": "satnamkhowal",
+      "status": "pending_repository_verification",
+      "priority": "P2"
+    },
+    {
+      "brand": "Bisa Computer Classes",
+      "domain": null,
+      "repository": null,
+      "holder": "satnamkhowal",
+      "status": "pending_repository_verification",
+      "priority": "P2"
+    }
+  ],
+  "last_verified": "2026-12-18"
 }
