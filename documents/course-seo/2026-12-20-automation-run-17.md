@@ -36,7 +36,7 @@ Four associated Actions runs are recorded as failed:
 - NPE lab validation — run 50515667091; job 155869447752.
 - Blog/NPE integration rehearsal — run 50515667153; job 155869448041.
 
-The job-log endpoint now returns BlobNotFound for all four jobs. Job records expose no step summaries. Therefore the exact failing assertions cannot be recovered from the retained Actions logs in this run. Do not guess at a code fix or merge #197 without rerunning validation and obtaining usable output.
+The job-log endpoint returned BlobNotFound for all four previous jobs, and their records exposed no step summaries. To recover diagnostics safely, I successfully requested reruns of all four failed jobs (GitHub accepted all four rerun requests). The rerun results and fresh logs are pending; the exact failing assertions are therefore not yet known. Do not guess at a code fix or merge #197 until the reruns provide usable output.
 
 ## Jaipur Engineers main registry baseline
 
@@ -65,7 +65,7 @@ Fetched `blogs/custom-posts.php` from `main`:
 | New branded image binaries | 0 |
 | New articles credited toward Jaipur Engineers' 500 target | 0 |
 
-No new article was created because the active queue already contains overlapping course guides and the shared renderer/QA failure is unresolved. Creating more articles before resolving those release gates would expand the draft backlog without producing indexable content.
+No new article was created because the active queue already contains overlapping course guides and the shared renderer/QA failure is unresolved. Creating more articles before resolving those release gates would expand the draft backlog without producing indexable content. The four failed validation jobs were successfully queued for rerun to recover the missing diagnostics.
 
 ## Next execution order
 
