@@ -70,3 +70,16 @@ Jaipur Engineers' 500 target: 0 additional articles credited this run. Cumulativ
 3. Resume batches on all four priority sites after exact registry, course URL, image/logo and deployment checks.
 4. Coordinate with Forsk image audit and Mango image QA before asset commits.
 5. Resolve Talta's canonical repository with owner-authorized evidence before any mutation.
+
+
+## Hourly run 11 — fresh audit (24 December 2026, 20:45 IST)
+
+Open GitHub PR search for `2027` returned: Jaipur Engineers 43; Groot Academy 26; Forsk Coding School 2; Clever Ape Academy 8; Mango Engineers 17; Groot Software 0; Forsk Technologies 0. The last two zeros mean no matches for this query, not no open PRs. Talta repository remains unresolved. No new website article or image binary was committed in this run; target throughput was 0/40 and no draft was counted as published.
+
+Jaipur Engineers main registry was fetched again: 177,444 bytes, blob `a0957ba9d5ea02aef562b37b65a57dbb24bc02c0`. A quick text scan produces repeated slug-like matches and cannot be treated as a unique article count. The previous 141 figure is not a verified numerator toward 500. A PHP-aware top-level key parser, referenced-file existence check, sitemap comparison, historical baseline and live URL checks remain required.
+
+Fresh public sources: [Jaipur Engineers homepage](https://jaipurengineers.com/) confirms the current Mansarovar address (122/228, Indra Path, Sector 12, Mansarovar, Jaipur, Rajasthan 302020) and current course families; [course catalogue](https://jaipurengineers.com/courses) lists Java Full Stack, Python, Python Full Stack, Data Science, AI, MERN, MEAN, Data Analytics, Power BI, Digital Marketing and Cyber Security; [brochure index](https://jaipurengineers.com/assets/brochures/course-catalog/index.html) lists 110 brochures; [Roadmaps 2027](https://www.jaipurengineers.com/career-roadmaps-2027) explicitly says its roadmaps are suggested plans, not fixed schedules, official syllabi or job guarantees.
+
+No article or image live URLs are claimed. Image prompts remain queued only; original logo binaries and an upload/render verification path were not confirmed. Jaipur Engineers' 500 cumulative verified count remains undetermined. The 40-article four-site shortfall is carried forward.
+
+Next: parse the registry correctly; reconcile the 43 Jaipur Engineers PR matches in dependency order; audit all current-main registries for the four priority sites; coordinate Forsk/Mango asset work; inspect full PR queues for Groot Software/Forsk Technologies; do not mutate an assumed Talta repository.
