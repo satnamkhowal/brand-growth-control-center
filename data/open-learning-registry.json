@@ -315,11 +315,11 @@
           "commit": "2141a4d607657067cebda36db3c0b359a10f3f47",
           "status": "starter published",
           "content": "README.md: lessons, practical example, exercises, roadmap",
-          "metadata": "description, course website, topics saved; final topic recheck pending",
+          "metadata": "Saved description, course URL, and verified topics: beginner-friendly, forsk-coding-school, java-tutorial, programming.",
           "course_url": "https://forskcodingschool.com/core-java-course-jaipur.php",
           "course_url_status": "source path evidence; live URL not independently tested",
           "pages": "enabled from main/root; build pending",
-          "next": "Verify topics and live Pages; test examples; expand modules"
+          "next": "Verify deployed Pages and live course URL; test examples; expand modules."
         }
       ],
       "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
