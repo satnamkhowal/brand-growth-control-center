@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Authoritative brand-to-repository lock registry. Canonical source repositories must not be changed by cross-brand work unless this registry is explicitly updated.",
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-28",
   "repository_owner": "satnamkhowal",
   "brands": [
     {
@@ -19,9 +19,10 @@
     },
     {
       "brand": "Forsk Coding School",
-      "canonical_repository": "satnamkhowal/forsk-coding-school",
+      "canonical_repository": "satnamkhowal/forskcodingschool.com",
       "canonical_website": "https://forskcodingschool.com",
-      "status": "locked"
+      "status": "locked",
+      "notes": "Renamed from satnamkhowal/forsk-coding-school; GitHub verified the old URL redirects to repository ID 1359958667 (same repository)."
     },
     {
       "brand": "Groot Academy",
