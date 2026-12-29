@@ -353,8 +353,8 @@
           "metadata": "Saved description, course URL, and verified topics: beginner-friendly, forsk-coding-school, java-tutorial, programming.",
           "course_url": "https://forskcodingschool.com/core-java-course-jaipur.php",
           "course_url_status": "source path evidence; live URL not independently tested",
-          "pages": "enabled from main/root; build pending",
-          "next": "Verify deployed Pages and live course URL; test examples; expand modules."
+          "pages": "Live verified 2026-12-29: https://forskcodingschool.github.io/java-free-tutorial/",
+          "next": "Test Java examples; verify official course URL independently; expand modules."
         },
         {
           "course": "SQL",
@@ -367,8 +367,9 @@
           "metadata": "Description, verified course URL, and topics: sql-tutorial, sqlite, beginner-friendly",
           "course_url": "https://forskcodingschool.com/sql-course-jaipur",
           "course_url_status": "live checked; source PHP redirected to clean course URL",
-          "pages": "enabled main/root; build pending",
-          "next": "Verify Pages deployment; test queries; split lessons into modules."
+          "pages": "Live verified 2026-12-29: https://forskcodingschool.github.io/sql-free-tutorial/",
+          "next": "Expand modules and add separate runnable SQL scripts; monitor indexation.",
+          "validation": "Five SQLite assertions passed locally: filters, join totals, left join, transaction rollback, total revenue."
         }
       ],
       "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
