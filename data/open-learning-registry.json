@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initiative": "Open Learning & GitHub SEO",
-  "checkpoint": "2026-12-28",
+  "checkpoint": "2026-12-29",
   "policy": {
     "publish_under_brand_org_only": true,
     "do_not_modify_source_repositories": true,
@@ -150,7 +150,37 @@
       "website": "https://jaipurengineers.com",
       "candidate_count": 120,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 114,
+        "alias_groups": [
+          [
+            "artificial-intelligence-course-in-jaipur.php",
+            "artificial-intelligence-course-jaipur.php"
+          ],
+          [
+            "cyber-security-course-in-jaipur.php",
+            "cyber-security-course-jaipur.php"
+          ],
+          [
+            "data-analytics-course-in-jaipur.php",
+            "data-analytics-course-jaipur.php"
+          ],
+          [
+            "data-science-course-in-jaipur.php",
+            "data-science-course-jaipur.php"
+          ],
+          [
+            "digital-marketing-course-in-jaipur.php",
+            "digital-marketing-course-jaipur.php"
+          ],
+          [
+            "machine-learning-course-in-jaipur.php",
+            "machine-learning-course-jaipur.php"
+          ]
+        ]
+      }
     },
     {
       "brand": "Mango Engineers",
@@ -204,7 +234,12 @@
       "website": "https://mangoengineers.com",
       "candidate_count": 40,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "AWS cloud source and live course page verified: https://mangoengineers.com/aws-cloud-course-jaipur.html; publish aws-cloud-free-tutorial next, then remaining verified courses.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 40,
+        "alias_groups": []
+      }
     },
     {
       "brand": "Forsk Coding School",
@@ -320,9 +355,28 @@
           "course_url_status": "source path evidence; live URL not independently tested",
           "pages": "enabled from main/root; build pending",
           "next": "Verify deployed Pages and live course URL; test examples; expand modules."
+        },
+        {
+          "course": "SQL",
+          "repo": "forskcodingschool/sql-free-tutorial",
+          "url": "https://github.com/forskcodingschool/sql-free-tutorial",
+          "visibility": "public",
+          "commit": "f669ae6b4ec70d0620194e6a5e3a6159b3240361",
+          "status": "starter published",
+          "content": "README.md: SQLite schema, filtering, joins, aggregation, transactions, exercises",
+          "metadata": "Description, verified course URL, and topics: sql-tutorial, sqlite, beginner-friendly",
+          "course_url": "https://forskcodingschool.com/sql-course-jaipur",
+          "course_url_status": "live checked; source PHP redirected to clean course URL",
+          "pages": "enabled main/root; build pending",
+          "next": "Verify Pages deployment; test queries; split lessons into modules."
         }
       ],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 89,
+        "alias_groups": []
+      }
     },
     {
       "brand": "Groot Academy",
@@ -371,7 +425,25 @@
       "website": "https://grootacademy.com",
       "candidate_count": 35,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 32,
+        "alias_groups": [
+          [
+            "digital-marketing-course-in-jaipur.html",
+            "digital-marketing-course-jaipur.php"
+          ],
+          [
+            "graphic-design-course-in-jaipur.html",
+            "graphic-design-course-jaipur.php"
+          ],
+          [
+            "ui-ux-design-course-in-jaipur.html",
+            "ui-ux-design-course-jaipur.php"
+          ]
+        ]
+      }
     },
     {
       "brand": "Clever Ape Academy",
@@ -472,7 +544,12 @@
       "website": "https://cleverapeacademy.com",
       "candidate_count": 87,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 87,
+        "alias_groups": []
+      }
     },
     {
       "brand": "CADMate India",
@@ -548,7 +625,12 @@
       "website": "https://cadmateindia.com",
       "candidate_count": 62,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 62,
+        "alias_groups": []
+      }
     },
     {
       "brand": "Groot Software",
@@ -582,7 +664,12 @@
       "website": "https://grootsoftware.com",
       "candidate_count": 20,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 20,
+        "alias_groups": []
+      }
     },
     {
       "brand": "Forsk Technologies",
@@ -633,7 +720,12 @@
       "website": "https://forsktechnologies.com",
       "candidate_count": 37,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 37,
+        "alias_groups": []
+      }
     },
     {
       "brand": "Disha Computer Classes",
@@ -766,7 +858,37 @@
       "website": "https://dishacomputerclasses.com",
       "candidate_count": 119,
       "publications": [],
-      "next": "Review active catalogue, collapse duplicate/legacy paths, choose distinctive beginner tutorial scope, publish and verify each repo individually."
+      "next": "Advanced Excel source and live course page verified: https://dishacomputerclasses.com/advanced-excel-course-jaipur; publish advanced-excel-free-tutorial next, then remaining verified courses.",
+      "provisional_dedup": {
+        "method": "Exact normalized slugs only: remove file extension and normalize -course-in-jaipur suffix; not confirmation of active distinct courses.",
+        "candidate_groups": 113,
+        "alias_groups": [
+          [
+            "artificial-intelligence-course-in-jaipur.php",
+            "artificial-intelligence-course-jaipur.php"
+          ],
+          [
+            "cyber-security-course-in-jaipur.php",
+            "cyber-security-course-jaipur.php"
+          ],
+          [
+            "data-analytics-course-in-jaipur.php",
+            "data-analytics-course-jaipur.php"
+          ],
+          [
+            "data-science-course-in-jaipur.php",
+            "data-science-course-jaipur.php"
+          ],
+          [
+            "digital-marketing-course-in-jaipur.php",
+            "digital-marketing-course-jaipur.php"
+          ],
+          [
+            "machine-learning-course-in-jaipur.php",
+            "machine-learning-course-jaipur.php"
+          ]
+        ]
+      }
     }
   ]
 }
