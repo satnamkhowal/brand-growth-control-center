@@ -92,7 +92,7 @@ This is a live search snapshot, not a complete branch count. Jaipur branch resul
 ## Coverage and next actions
 
 1. Resolve the current PR stack and exact duplicate topics before starting a new 10-article batch on any priority brand.
-2. For Jaipur, reconcile current `blogs/custom-posts.php` (147? not asserted here; fetch current main before using a count) with all existing 2027 PR/branch article slugs. PRs and branch drafts are not publications.
+2. For Jaipur, reconcile current `blogs/custom-posts.php` (147 slug-key entries on main at this run; this is not a count of new verified live publications) with all existing 2027 PR/branch article slugs. PRs and branch drafts are not publications.
 3. Validate #270 with PHP lint, full registry parsing, local render, sitemap inclusion and deployment verification. It remains draft until these pass.
 4. Work through Groot Academy's existing blog-factory QA/release holds and its 2027 study backlog rather than creating overlapping articles.
 5. Continue Forsk and Clever Ape's unique remaining intents after deduplication.
@@ -120,3 +120,10 @@ After the initial report was committed, the Forsk Coding School image audit was 
 The Jaipur Engineers Blog PHP validation workflow for PR #270 completed as failure, but the job record shows `runner_id=0`, empty runner name, and `steps=[]`; the same empty-runner signature appears across other workflows in the PR. This does not establish a PHP syntax error. It establishes that the GitHub-hosted job did not reach any step. [Workflow run](https://github.com/satnamkhowal/jaipurengineers.com/actions/runs/52625740327).
 
 The exact Jaipur Engineers original logo file was not identified by the repository code-search query in this run. Keep the image field empty and do not claim logo-composited artwork until the original asset is inspected.
+
+
+## Additional verified coverage note — Groot Software and Jaipur registry
+
+- The current Jaipur Engineers `blogs/custom-posts.php` file on main contains exactly 147 occurrences of the native `slug` registry key. The new Run 11 slug is absent from main, as expected while PR #270 remains unmerged. This registry count is not a verified count of indexable/live URLs and is not credited toward the new 500-article target.
+- Groot Software's current internship pathway page lists 77 course-aligned pathways tied to courses in the live Groot Academy directory. It explicitly says internship availability, eligibility and project scope are confirmed individually; do not invent a fixed duration, stipend or guaranteed placement. Source: https://grootsoftware.com/internship-registration-form/.
+- Groot Software's current Jaipur head-office address is listed as 122/67, Madhyam Marg, Sector 122, Sector 12, Mansarovar, Jaipur, Rajasthan 302020, with contact +91 9610967825. Source: https://grootsoftware.com/contact.php.
