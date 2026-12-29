@@ -111,3 +111,12 @@ This is a live search snapshot, not a complete branch count. Jaipur branch resul
 - Other brand publications this run: 0.
 
 Do not infer a cumulative 500-target count from the registry, branch names, PRs or old candidate counts. Maintain separate draft, merged, and live-verified counts.
+
+
+## Run 11 addendum — image queue and CI runner evidence
+
+After the initial report was committed, the Forsk Coding School image audit was inspected. Its active P0 queue contains 12 course pages with already-referenced but missing Forsk-specific WebP assets. The documented order is to repair those live course-page references first, then inspect P1 course visuals, and only afterward work on page-verified blog images. This is an explicit coordination hold: do not start a competing Forsk blog-image batch while the P0 queue is active. See [Forsk image audit](https://github.com/satnamkhowal/forskcodingschool.com/blob/main/docs/FORSK-IMAGE-AUDIT.md).
+
+The Jaipur Engineers Blog PHP validation workflow for PR #270 completed as failure, but the job record shows `runner_id=0`, empty runner name, and `steps=[]`; the same empty-runner signature appears across other workflows in the PR. This does not establish a PHP syntax error. It establishes that the GitHub-hosted job did not reach any step. [Workflow run](https://github.com/satnamkhowal/jaipurengineers.com/actions/runs/52625740327).
+
+The exact Jaipur Engineers original logo file was not identified by the repository code-search query in this run. Keep the image field empty and do not claim logo-composited artwork until the original asset is inspected.
