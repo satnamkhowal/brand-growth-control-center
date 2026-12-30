@@ -65,6 +65,6 @@ For every new hero, create a unique topic-matched 16:9 WebP with a short readabl
 - New article/image binaries committed: **0**
 - New live article URLs verified: **0**
 - New brand-site publication commits: **0**
-- New control-center report commit: pending this file commit.
+- New control-center report commit: this report was committed and read back successfully.
 
 Do not count drafts, open PRs, prompt files, template seeds or unverified deployment URLs toward the Jaipur Engineers 500-new-article target. Maintain per-brand cumulative counts based only on validated main-branch articles with live verification where available.
