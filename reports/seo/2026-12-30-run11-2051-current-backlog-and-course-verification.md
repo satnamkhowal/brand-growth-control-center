@@ -8,7 +8,7 @@ Fresh public research and connected GitHub checks were completed on this run. No
 
 - File: `blogs/custom-posts.php`
 - Blob SHA: `13b44bce78acb0c2ec5ebdc205c67388e7c83f89`
-- Top-level post declarations counted from the current file: **11**
+- Top-level post declarations counted from the current file: **78**
 - This is a registry count, not a count of independently live, indexable or newly published pages.
 - No new contribution toward the 500-new-article goal is claimed in this run.
 
