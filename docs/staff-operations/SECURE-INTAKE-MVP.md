@@ -43,7 +43,7 @@ This repository is **public** and must contain **no student names, mobile number
 ## First intake checkpoint
 - One image-based fee receipt was supplied in a private chat on 2026-11-13.
 - A separate private workbook was generated locally and requires transfer into an access-controlled destination. No identifying details copied into this public repository.
-- Google Sheets cloud import has **not** succeeded; do not mark cloud persistence or automatic intake as operational.
+- Successful, access-controlled Google Sheets import is **not verified**; do not mark cloud persistence or automatic intake as operational.
 - Next: provision private storage and database, verified staff accounts, secure Sheets reporting, and test duplicate detection + OCR review end to end.
 
 ## Acceptance criteria
