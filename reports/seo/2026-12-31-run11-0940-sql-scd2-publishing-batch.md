@@ -60,3 +60,11 @@ Do not count the new Jaipur Engineers article as live until deployment and rende
 - Public web check of the intended article URL returned an access/internal error; live HTTP and rendered publication are not confirmed.
 - 2027 branch searches returned 73 Jaipur Engineers, 10 Groot Academy, 18 Forsk Coding School and 9 Clever Ape Academy matches in the first response. Each response supplied a cursor; cursor follow-up returned zero rows, so branch inventory pagination remains unresolved and these counts are not exhaustive.
 - Installed-repository search for Talta did not identify a repository named Talta Software or taltasoftware.com. No guessed repo was modified.
+
+## Hero image prompt (separate asset workflow; not generated/uploaded)
+
+- Filename: `sql-slowly-changing-dimension-type-two-jaipur-2027.webp`
+- Intended path: `assets/images/blog-image/sql-slowly-changing-dimension-type-two-jaipur-2027.webp`
+- Alt text: `SQL Type 2 slowly changing dimension diagram showing two historical customer versions with effective dates and one current record`
+- Prompt: Create a polished 16:9 landscape editorial hero graphic for a practical SQL Data Analytics project. Show a clear, readable data-model diagram with a customer business key, two sequential dimension versions, effective-from/effective-to columns, one current-row badge, and an order fact linked to the correct historical surrogate key. Use a professional orange, charcoal and warm-white palette with crisp database-table geometry. Add the short headline “SQL History 2027”. No people, no stock-photo look, no extra copy. Reserve a clean logo placement area and composite the exact existing Jaipur Engineers original logo asset unchanged only after its repository file is located and verified. Do not redraw or approximate the logo.
+- Image status: prompt only. No binary asset or direct image URL exists yet.
