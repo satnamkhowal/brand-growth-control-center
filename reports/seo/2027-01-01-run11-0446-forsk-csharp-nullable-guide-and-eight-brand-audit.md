@@ -112,3 +112,10 @@ The Forsk article is committed and registered on main but is not counted as live
 4. Continue distinct batches for Jaipur Engineers, Groot Academy and Clever Ape Academy; retain the Forsk image-audit coordination requirement.
 5. Continue Mango Engineers, Groot Software and Forsk Technologies existing backlogs.
 6. Recover Talta Software's exact repository identity before attempting edits.
+
+
+## Post-commit public verification attempt
+- On 1 January 2027, the public Forsk blog archive was accessible at https://forskcodingschool.com/blog/ and exposed the Knowledge Hub, but the retrieved search snapshot predates this commit.
+- Direct open of https://forskcodingschool.com/blog/csharp-nullable-reference-types-api-boundaries-jaipur-2027/ returned an access/internal error from the web retrieval service. This is not proof of an HTTP 404 and not proof of a successful live deployment.
+- The official C# course page was accessible at https://forskcodingschool.com/c-sharp-course-jaipur.php and confirms the C# learning path.
+- Production status remains UNVERIFIED. No live article or image is counted.
