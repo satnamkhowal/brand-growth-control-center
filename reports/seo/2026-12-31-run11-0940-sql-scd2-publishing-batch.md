@@ -53,3 +53,10 @@ Fresh 2027 branch searches were performed for Jaipur Engineers, Groot Academy, F
 - Talta Software: 0 (repository unresolved)
 
 Do not count the new Jaipur Engineers article as live until deployment and rendering are checked. The 500 target counter remains unchanged for confirmed live publications.
+
+## Post-commit checks
+
+- GitHub Actions push-run lookup for the sitemap commit returned no workflow runs; therefore no PHP lint or deployment job result is available from that commit.
+- Public web check of the intended article URL returned an access/internal error; live HTTP and rendered publication are not confirmed.
+- 2027 branch searches returned 73 Jaipur Engineers, 10 Groot Academy, 18 Forsk Coding School and 9 Clever Ape Academy matches in the first response. Each response supplied a cursor; cursor follow-up returned zero rows, so branch inventory pagination remains unresolved and these counts are not exhaustive.
+- Installed-repository search for Talta did not identify a repository named Talta Software or taltasoftware.com. No guessed repo was modified.
