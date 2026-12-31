@@ -77,3 +77,14 @@ The repo's current branch and PR inventory is active and not exhausted. Other th
 | Talta Software | blocked | 0 | 0 |
 
 The 500-article Jaipur Engineers target remains active. This run adds one committed source article but zero verified live publications. Do not increment the confirmed-live cumulative total until PHP/runtime, sitemap and production URL checks pass.
+
+
+## Featured-image repository inspection addendum
+
+The image-directory and brand-asset inspection found:
+- Jaipur Engineers blog assets: `assets/images/blog-image/` exists and already contains many topic-specific JPG/WebP pairs. Logo candidates in `assets/images/`: `JaIpur Engineers logo on white background.jpg`, `Jaipur Engineer logo in white background.jpg`, `Jaipur Engineers Logo with black background.jpg`.
+- Groot Academy blog assets: `assets/images/blog/` exists. Original-logo candidates in `assets/images/`: `Groot-Logo-transparent.png`, `Groot-Logo-transparent-on-black.png`, `Groot-Logo-transparent-on-white.png` and icon variants.
+- Forsk Coding School blog assets: `assets/images/blog/` exists. Logo candidates in `assets/images/logos/`: `forsk-logo-horizontal.png`, `forsk-full-dark-transparent.png`, `forsk-full-white-transparent.png`, `forsk-supplied-logo.png`.
+- Clever Ape Academy blog assets: `assets/images/blogs/` exists. Logo candidates in `assets/images/branding/`: `clever-ape-academy-logo-transparent.svg`, `clever-ape-academy-header-logo.webp`, `clever-ape-supplied-logo.png`.
+
+These are repository filename candidates, not yet visually compared against the user's supplied logo references. Do not claim a logo was placed in a generated image until its visual identity and exact binary are verified. The separate image workflow remains pending.
