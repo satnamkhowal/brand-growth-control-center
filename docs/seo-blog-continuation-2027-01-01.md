@@ -1,0 +1,115 @@
+# SEO blog continuation checkpoint — 1 January 2027
+
+## Run outcome
+
+No new articles were merged or counted as published in this pass. The canonical repository audit exposed a large, overlapping set of open branches and PRs, many explicitly marked draft or blocked on image binaries, PHP/route validation, sitemap checks, or current-main reconciliation. Publishing another batch without first reconciling those branches would risk duplicate slugs and conflicting edits.
+
+## Canonical repository identities
+
+The authoritative lock file is `data/brand-repository-locks.json` (last verified 2026-12-28). It confirms:
+- Jaipur Engineers — `satnamkhowal/jaipurengineers.com`
+- Groot Academy — `satnamkhowal/grootacademy.com`
+- Forsk Coding School — `satnamkhowal/forskcodingschool.com`
+- Clever Ape Academy — `satnamkhowal/cleverapeacademy.com`
+- Mango Engineers — `satnamkhowal/mangoengineers.com`
+- Groot Software — `satnamkhowal/grootsoftware.com`
+- Forsk Technologies — `satnamkhowal/forsktechnologies.com`
+
+The requested Talta Software repository was not found in the installed-repository search and is not present in the canonical lock registry. Do not guess a repository name or push to an unverified target.
+
+## Jaipur Engineers — P0 / 500-article target
+
+Current-main `blogs/custom-posts.php` was read successfully. It already contains numerous 2027 project-led articles across Python, SQL, Java/Spring Boot, Power BI, MERN, Excel and interview preparation. Examples include:
+- `python-invoice-pdf-extraction-review-jaipur-2027`
+- `sql-slowly-changing-dimension-type-two-jaipur-2027`
+- `java-spring-boot-order-checkout-transaction-jaipur-2027`
+- `power-bi-filter-context-validation-jaipur-2027`
+- `python-api-pagination-contract-testing-jaipur-2027`
+- `mern-optimistic-concurrency-jaipur-2027`
+
+These are existing registry entries, not new output from this run. Do not count them toward the 500-new-article target without auditing their source and publication status.
+
+Open PR queue includes:
+- [#273 Django multi-step form validation](https://github.com/satnamkhowal/jaipurengineers.com/pull/273) — draft; hero binary and validation pending.
+- [#271 Replace 90 generic blog entries with practical exercises](https://github.com/satnamkhowal/jaipurengineers.com/pull/271) — non-draft; mergeability/current-main reconciliation and QA required.
+- [#270 Django static-files deployment audit](https://github.com/satnamkhowal/jaipurengineers.com/pull/270) — draft.
+- [#269 Excel XLOOKUP invoice reconciliation](https://github.com/satnamkhowal/jaipurengineers.com/pull/269) — draft.
+- [#268 React optimistic UI rollback](https://github.com/satnamkhowal/jaipurengineers.com/pull/268) — draft.
+- [#266 ML feature-importance stability](https://github.com/satnamkhowal/jaipurengineers.com/pull/266) — draft.
+- [#265 Power Query folder combine](https://github.com/satnamkhowal/jaipurengineers.com/pull/265) — draft.
+- [#264 SQL reconciliation exception report](https://github.com/satnamkhowal/jaipurengineers.com/pull/264) — draft.
+- [#263 Python API pagination and retry](https://github.com/satnamkhowal/jaipurengineers.com/pull/263) — draft.
+- [#262 Python timezone-aware event deduplication](https://github.com/satnamkhowal/jaipurengineers.com/pull/262) — draft.
+- [#261 Python structured-log redaction](https://github.com/satnamkhowal/jaipurengineers.com/pull/261) — draft.
+- [#260 Python CSV schema drift validation](https://github.com/satnamkhowal/jaipurengineers.com/pull/260) — draft.
+- [#259 Data Analytics metric dictionary](https://github.com/satnamkhowal/jaipurengineers.com/pull/259) — draft.
+- [#258 Java Spring Boot correlation IDs](https://github.com/satnamkhowal/jaipurengineers.com/pull/258) — draft.
+- [#257 Data Analytics after BA](https://github.com/satnamkhowal/jaipurengineers.com/pull/257) — draft.
+- [#256 QA for ten reviewed seed URLs](https://github.com/satnamkhowal/jaipurengineers.com/pull/256) — draft QA branch; not an article.
+- [#255 Power BI DAX debugging](https://github.com/satnamkhowal/jaipurengineers.com/pull/255) — draft.
+- [#253 Java zero-downtime migrations](https://github.com/satnamkhowal/jaipurengineers.com/pull/253) — draft.
+
+The branch search also surfaced older overlapping SEO work (course comparisons, Java, Python, Data Analytics, internships, security and full-stack paths). The complete branch list must be matched to PRs and current-main content before choosing new slugs.
+
+## Other priority brands
+
+### Groot Academy
+Open PR review found active route/content recovery and technical fixes alongside SEO content. In particular:
+- [#1039 redesign content continuity recovery](https://github.com/satnamkhowal/grootacademy.com/pull/1039) — draft.
+- [#1038 recover 471 Search Console routes and batch calendar](https://github.com/satnamkhowal/grootacademy.com/pull/1038) — non-draft; not mergeable at audit time.
+- [#1035 internship project selection guide](https://github.com/satnamkhowal/grootacademy.com/pull/1035) — draft.
+- [#1023 Python CSV import checkpoint guide](https://github.com/satnamkhowal/grootacademy.com/pull/1023) — non-draft, not mergeable at audit time.
+- [#1032 robots/sitemap declarations](https://github.com/satnamkhowal/grootacademy.com/pull/1032) — non-draft; reconcile before merging.
+
+The course/page PHP registry also had recent syntax-fix PRs (#1028–#1031); resolve these before broad publishing.
+
+### Forsk Coding School
+Canonical repo is the renamed `forskcodingschool.com` repository (not the historical hyphenated name). Open work includes operational/security and SEO queues. Examples:
+- [#364 Java JDBC transaction/rollback guide](https://github.com/satnamkhowal/forskcodingschool.com/pull/364) — draft; image and validation gates.
+- [#352 eight Java lessons and learning sitemap](https://github.com/satnamkhowal/forskcodingschool.com/pull/352) — non-draft, not mergeable at audit time.
+- [#348 AWS IAM least-privilege guide](https://github.com/satnamkhowal/forskcodingschool.com/pull/348) — draft.
+- [#396 separate general/seasonal internship intent](https://github.com/satnamkhowal/forskcodingschool.com/pull/396) — draft.
+- [#390 remove tracked credential fallbacks](https://github.com/satnamkhowal/forskcodingschool.com/pull/390) — draft security work; do not bypass.
+
+Forsk's existing image-audit/asset work must be coordinated before touching shared image paths.
+
+### Clever Ape Academy
+Open content and SEO work includes:
+- [#65 Playwright visual regression guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/65) — draft.
+- [#62 Playwright accessibility guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/62) — draft.
+- [#61 flaky-test triage guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/61) — draft.
+- [#59 API pagination contract guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/59) — draft.
+- [#58 Google Ads location targeting guide](https://github.com/satnamkhowal/cleverapeacademy.com/pull/58) — image binary and production checks pending.
+- [#67 education learning-guide recovery](https://github.com/satnamkhowal/cleverapeacademy.com/pull/67) — non-draft but not mergeable at audit time.
+
+Earlier open course-comparison/design/marketing PRs (#39–#49) also need changed-file and duplicate review before creating overlapping topics.
+
+### Mango Engineers
+Branch search confirms a substantial existing SEO backlog, including `seo/mango-500-editorial-batch-001`, `seo/mango-technical-blog-factory`, catalogue-link audits, internal-link audits, Data Analytics SQL tutorial work, DevOps course depth and internship/course clarity. Do not add another generic 500-blog batch until the editorial batch branch and its article inventory are inspected.
+
+### Groot Software and Forsk Technologies
+Canonical repositories are confirmed by the lock registry, but PR/branch and blog-registry inventories were not completed in this pass. No article count or publication claim is made.
+
+## Image and publication status
+
+No new hero image binaries were created or uploaded in this pass. A Markdown prompt is not an image. For each article, the next worker must verify the exact original logo file, create a distinct 16:9 topic-specific WebP with a short readable headline, inspect the result, and then update featured-image/alt metadata. Do not claim a direct live image URL until the asset is committed and HTTP/render checked.
+
+No PHP lint, full-site route tests, sitemap validation, production HTTP checks, or live rendering checks were run in this pass. Consequently, this checkpoint records repository/PR evidence only; it does not claim publication.
+
+## Next execution order
+
+1. Reconcile Jaipur Engineers PR #271 and its noindex/indexing safeguards first; inspect #273 and the next draft batch against current main before writing new slugs.
+2. For each priority brand, map every open SEO PR/branch to actual article files and registry entries; distinguish drafts, duplicate topics and unrelated technical fixes.
+3. Resume new batch writing only for uncovered search intents, with 2027 in every Jaipur Engineers title.
+4. Complete exact-logo hero assets and validate PHP, route canonical, blog index and sitemap before merging.
+5. Verify production article and image URLs independently after deployment; update cumulative counts only for verified live articles.
+6. Continue Mango Engineers' existing 500-editorial batch rather than creating a duplicate plan.
+7. Resolve Talta Software's canonical repository identity through an explicit repository-lock update before any write.
+
+## Verified output this run
+
+- New articles merged/published: **0**
+- New image binaries committed: **0**
+- Live URLs verified: **0**
+- Jaipur Engineers 500-target increment: **0**
+- Control-center checkpoint: this document
