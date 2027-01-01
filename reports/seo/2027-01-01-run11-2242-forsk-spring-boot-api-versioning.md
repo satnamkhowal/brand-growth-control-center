@@ -69,3 +69,8 @@ API results were freshly fetched this run. A 100-item page cap means Jaipur Engi
 - Jaipur Engineers 500 target: unchanged; do not count unverified source commits.
 - Four-site 40-per-run target: Forsk 1 source article; Jaipur Engineers 0; Groot Academy 0; Clever Ape Academy 0. Remaining target shortfall is 39 before any live-verification gates.
 - Next actions: retry Forsk image-manifest update; inspect and coordinate Forsk asset-audit PR #393; run PHP/CI and production checks; continue non-overlapping batches for Jaipur Engineers, Groot Academy and Clever Ape Academy; reconcile PRs before promoting further content.
+
+
+## Post-commit editorial refinement
+
+Added a short, source-checked Jaipur-local learning note to the article. It says the public contact page identifies Shyam Nagar, Jaipur and advises confirming exact visit details, batch timing, fees and availability directly; it does not invent a street address or timetable. Follow-up article commit: https://github.com/satnamkhowal/forskcodingschool.com/commit/cf30c5697ee086fac03f738fffc3c92a2dde090c.
