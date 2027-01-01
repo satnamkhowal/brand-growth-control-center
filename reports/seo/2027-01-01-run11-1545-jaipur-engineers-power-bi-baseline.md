@@ -97,3 +97,34 @@ Talta Software repository `satnamkhowal/taltasoftware.com` returned GitHub 404. 
 6. Ask for no approval; proceed with safe, verified work in subsequent scheduled runs.
 7. Complete actual WebP generation, original logo verification, PHP/site checks and live HTTP/render checks before counting a page as published.
 
+
+
+## Expanded open-PR search (query: `course`, state: open)
+
+The connected GitHub search returned these counts. Values of 100 are capped results, not exact totals.
+
+| Repository | Open PRs returned |
+|---|---:|
+| Jaipur Engineers | 100 (cap) |
+| Groot Academy | 100 (cap) |
+| Forsk Coding School | 16 |
+| Mango Engineers | 100 (cap) |
+| Clever Ape Academy | 18 |
+| Groot Software | 10 |
+| Forsk Technologies | 12 |
+| Talta Software | Not found (404) |
+
+Additional high-priority work to avoid duplicating:
+- Jaipur Engineers #250 course canonical repair, #271 migration, and #268/#265/#263/#262/#260/#259/#257/#255 technical project guides.
+- Groot Academy #1029/#1031/#1030/#1028 PHP syntax fixes; #1039 content recovery; #1023 Python CSV checkpoint; #994 internship links.
+- Forsk Coding School #393 stale course-card images, #391 portrait fixtures, #352 Java lesson publication, #364 JDBC draft, #348 AWS IAM guide.
+- Mango Engineers #1144 image performance/accessibility audit, #1143 route mapping, #1142 catalogue links, #1138 enrolment copy, #1136 DevOps guide, #1133 internal-link audit.
+- Clever Ape #66 sitemap redirects, #65 Playwright visual regression, #63 enquiry remediation, #57 digital marketing module descriptions, #61/#59 testing guides.
+- Groot Software #61 training-tag consolidation, #56/#55 internship pathways, #57 broken Academy links, #50 Linux/Docker guides, #48 SQL/software-testing guides.
+- Forsk Technologies #59 course-link repairs, #55 Python/ML, #54 GenAI, #53 PHP/Django, #39 JPA/Hibernate and #3 secure enquiry form.
+
+Branch search continuation pages were requested for all repositories that returned cursors; those follow-up calls returned no additional branches. The branch counts in the table above are therefore the results returned by the first page for each 2027 search.
+
+## Public brand identity reconciliation
+
+A current public LinkedIn result for Forsk Technologies describes it as a Jaipur software/IT-services company with a separate Forsk Coding School training initiative. However, the connected `forsktechnologies.com` repository README describes a generic legacy “Techco” static template and does not establish the production content architecture for the Forsk Technologies brand. Hold blog publishing there until the correct site/repository mapping is confirmed. See https://in.linkedin.com/company/forsktechnologies.
