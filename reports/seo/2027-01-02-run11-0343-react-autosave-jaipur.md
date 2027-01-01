@@ -66,3 +66,30 @@ Open PRs remain separate workstreams. Forsk Technologies PR #59 is the 27-course
 3. Continue duplicate-safe batches on Groot Academy, Forsk Coding School and Clever Ape Academy after one-pass registry/PR reconciliation.
 4. Reconcile remaining course-by-course backlog across Mango Engineers, Groot Software and Forsk Technologies.
 5. Resolve Talta's canonical repository identity.
+
+
+## Fresh open-PR inventory checked in this run
+
+GitHub REST first-page open-PR results (100 per_page cap where reached):
+
+| Repository | Open PRs returned |
+|---|---:|
+| jaipurengineers.com | 100 (page cap reached) |
+| grootacademy.com | 100 (page cap reached) |
+| forskcodingschool.com | 23 |
+| cleverapeacademy.com | 27 |
+| mangoengineers.com | 100 (page cap reached) |
+| grootsoftware.com | 22 |
+| forsktechnologies.com | 19 |
+| taltasoftware.com | 404 / not found |
+
+High-priority active work to preserve:
+- Jaipur Engineers #273 Django multi-step validation; #271 replaces 90 generic entries; #270 Django static-file deployment; #268 React optimistic UI rollback; #266 ML feature-importance stability; #265 Power Query folder combine; #264 SQL reconciliation exception report.
+- Groot Academy #1040 footer links; #1039 content recovery; #1038 Search Console route recovery; #1035 internship guide; #1031 and #1030 PHP/course registry repairs; #1023 Python CSV import guide.
+- Forsk Coding School #400 sitemap reconciliation; #396 internship intent; #393 image references; #390 tracked credential fallback removal; #382 coordination validator.
+- Clever Ape #67 education guide recovery; #66 sitemap cleanup; #65 Playwright visual guide; #62 accessibility testing; #61 flaky-test triage; #59 API pagination; #58 Google Ads location targeting.
+- Mango Engineers #1150 FAQ/graphics QA; #1148 and #1147 graphics/content stack; #1145 enquiry consent/CSRF; #1144 image performance/accessibility audit.
+- Groot Software #61 training-tag consolidation; #59 internship enquiry wording; #57 Academy link repairs; #56 course/internship pathways; #50 Linux/Docker guides.
+- Forsk Technologies #59 course-guide link repair; #55 Python data science/ML; #54 generative AI; #53 PHP/Django; #39 JPA/Hibernate.
+
+The open PR totals for Jaipur Engineers, Groot Academy and Mango Engineers are at the API page cap and are not exact totals. PR branches are not counted as published articles. Talta's canonical repository remains unresolved; the exact candidate `satnamkhowal/taltasoftware.com` returned 404.
