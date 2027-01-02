@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-02",
+  "brands": [
+    {
+      "brand": "Best Data Science Institute",
+      "website": "https://bestdatascienceinstitute.com",
+      "https_status": 200,
+      "repository_lock": null,
+      "registry_branches": [
+        "DS-01",
+        "DS-02"
+      ],
+      "google_links_observed": 2
+    },
+    {
+      "brand": "CAD Mate India",
+      "website": "https://cadmateindia.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/cadmateindia.com",
+      "registry_branches": [
+        "CM-01",
+        "CM-02"
+      ],
+      "google_links_observed": 1
+    },
+    {
+      "brand": "Clever Ape Academy",
+      "website": "https://cleverapeacademy.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/cleverapeacademy.com",
+      "registry_branches": [
+        "CA-01"
+      ],
+      "google_links_observed": 1
+    },
+    {
+      "brand": "College in Jaipur",
+      "website": "https://collegeinjaipur.com",
+      "https_status": 200,
+      "repository_lock": null,
+      "registry_branches": [],
+      "google_links_observed": 0
+    },
+    {
+      "brand": "Disha Computer Classes",
+      "website": "https://dishacomputerclasses.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/dishacomputerclasses.com",
+      "registry_branches": [
+        "DC-01",
+        "DC-02"
+      ],
+      "google_links_observed": 0
+    },
+    {
+      "brand": "Forsk Coding School",
+      "website": "https://forskcodingschool.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/forskcodingschool.com",
+      "registry_branches": [
+        "FS-01",
+        "FS-02",
+        "FS-03",
+        "FS-04",
+        "FS-05",
+        "FS-06"
+      ],
+      "google_links_observed": 2
+    },
+    {
+      "brand": "Forsk Technologies",
+      "website": "https://forsktechnologies.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/forsktechnologies.com",
+      "registry_branches": [],
+      "google_links_observed": 0
+    },
+    {
+      "brand": "Groot Academy",
+      "website": "https://grootacademy.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/grootacademy.com",
+      "registry_branches": [
+        "GA-01",
+        "GA-02",
+        "GA-03",
+        "GA-04",
+        "GA-05"
+      ],
+      "google_links_observed": 0
+    },
+    {
+      "brand": "Groot Software",
+      "website": "https://grootsoftware.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/grootsoftware.com",
+      "registry_branches": [
+        "GS-01",
+        "GS-02",
+        "GS-03",
+        "GS-04"
+      ],
+      "google_links_observed": 0
+    },
+    {
+      "brand": "Jaipur Engineers",
+      "website": "https://jaipurengineers.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/jaipurengineers.com",
+      "registry_branches": [
+        "JE-01",
+        "JE-02"
+      ],
+      "google_links_observed": 1
+    },
+    {
+      "brand": "Mango Engineers",
+      "website": "https://mangoengineers.com",
+      "https_status": 200,
+      "repository_lock": "satnamkhowal/mangoengineers.com",
+      "registry_branches": [
+        "ME-01",
+        "ME-02"
+      ],
+      "google_links_observed": 2
+    }
+  ]
+}

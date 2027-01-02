@@ -53,3 +53,5 @@ Owner-requested [live GSC audit and prioritized implementation queue](documents/
 ## Business branch master directory — 4 December 2026
 
 The [business branch master registry](data/business-branch-master.json) records 9 directory brands and 26 location records, including training locations, counselling offices, corporate offices and a candidate location. It includes stable branch IDs, public contacts, Maps/review links, source and verification notes. Four Forsk GBP verification statuses are user-reported; the remaining records require confirmation. This is a coordination snapshot, not proof of current operation, listing ownership, or GBP management access. Private management links remain outside this public repository. The directory does not modify the canonical repository lock registry (including Forsk Technologies); Best Data Science Institute has no new repository lock implied by this inventory.
+
+[Brand website and Google listing audit](reports/website-audit.md)
