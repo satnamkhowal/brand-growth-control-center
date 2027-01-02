@@ -21,3 +21,15 @@ Within the five selected accounts, Google counts cover website links seen on man
 ## Change log
 
 Brand operations owns this routine inventory for all brands in [the audit data](../data/website-audit.json). It lists URLs and locked repositories. The controller changes are README.md, reports/website-audit.md and data/website-audit.json. Direct main update, no PR or website deployment. Checked domain uniqueness, hosting matches and HTTPS responses. Remaining work is to verify outstanding listing URLs and resolve ambiguous branch addresses before updating the master.
+
+## Additional Google website evidence | 2027-01-02
+
+Partial audit across seven account inventories. Of 41 distinct profile records, 16 have website evidence and 25 await a check. Different records can represent the same physical branch. The earlier table counts only the original five accounts.
+
+| Saved website in additional Google export | Records |
+|---|---:|
+| forskcodingschool.com | 5 |
+| cadmateindia.com | 1 |
+| swiggywala.com | 1 |
+
+These seven saved fields establish the configured destination only. None establishes public visibility. Two other records were visible in Manager without a confirmed website field. Brand operations owns the remaining routine review. Only this report changed. Checked export totals and distinct record IDs locally. No deployment, profile edits or branch reassignment.
